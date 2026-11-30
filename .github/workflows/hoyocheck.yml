@@ -1,0 +1,55 @@
+name: HoyoCheck
+
+on:
+  schedule:
+    - cron: "5 16 * * *"     # 13:05 in Brazil: daily check-in (and codes)
+    - cron: "35 */3 * * *"   # every 3 hours: new codes
+  workflow_dispatch:
+    inputs:
+      job:
+        description: What to run
+        type: choice
+        options: [both, checkin, codes]
+        default: both
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hoyocheck
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Daily check-in
+        if: github.event.schedule == '5 16 * * *' || (github.event_name == 'workflow_dispatch' && inputs.job != 'codes')
+        env:
+          HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 scripts/hoyo.py checkin
+
+      - name: Codes
+        if: always() && (github.event_name == 'schedule' || inputs.job != 'checkin')
+        env:
+          HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
+          HOYOVERSE_COOKIE: ${{ secrets.HOYOVERSE_COOKIE }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 scripts/hoyo.py codes
+
+      - name: Save results for the app
+        if: always()
+        run: |
+          git config user.name "hoyocheck"
+          git config user.email "hoyocheck@users.noreply.github.com"
+          git add status
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -q -m "Results $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull -q --rebase && git push -q
