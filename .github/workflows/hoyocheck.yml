@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "5 16 * * *"     # 13:05 in Brazil: daily check-in (and codes)
     - cron: "35 */3 * * *"   # every 3 hours: new codes
+  push:
+    paths: ["run.txt"]       # changing run.txt runs both (lets Claude start a test run)
   workflow_dispatch:
     inputs:
       job:
@@ -30,14 +32,14 @@ jobs:
           python-version: "3.12"
 
       - name: Daily check-in
-        if: github.event.schedule == '5 16 * * *' || (github.event_name == 'workflow_dispatch' && inputs.job != 'codes')
+        if: github.event.schedule == '5 16 * * *' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.job != 'codes')
         env:
           HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python3 scripts/hoyo.py checkin
 
       - name: Codes
-        if: always() && (github.event_name == 'schedule' || inputs.job != 'checkin')
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.job != 'checkin')
         env:
           HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
           HOYOVERSE_COOKIE: ${{ secrets.HOYOVERSE_COOKIE }}
