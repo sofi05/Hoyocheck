@@ -1,0 +1,310 @@
+{
+  "codes": [
+    {
+      "game": "genshin",
+      "code": "PJ2KEBRAYSRM",
+      "rewards": "Primogem*60;Adventurer's Experience*5",
+      "at": "2026-11-30T19:46:11Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "genshin",
+      "code": "CDOF4X83H7X2",
+      "rewards": "Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5",
+      "at": "2026-11-30T19:46:11Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "genshin",
+      "code": "QYJWFB784MFL",
+      "rewards": "Primogem*60;Adventurer's Experience*5",
+      "at": "2026-11-30T19:46:11Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "genshin",
+      "code": "POYMANSXF877",
+      "rewards": "Primogem*20;Geode of Replication*160",
+      "at": "2026-11-30T19:46:11Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "genshin",
+      "code": "AZHGG7H2ZQZS",
+      "rewards": "",
+      "at": "2026-11-30T19:46:11Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "5S6ZHRWTDNJB",
+      "rewards": "60 stellar jade",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "4TKSX77Y58QK",
+      "rewards": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "STARRAILGIFT",
+      "rewards": "50 stellar jade, 10k credits, two traveler’s guides, and five bottled soda",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "IFYOUAREREADINGTHIS",
+      "rewards": "60 stellar jade and one fuel",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "FAREWELL",
+      "rewards": "60 stellar jade and one fuel",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "CTK5DRQVT48F",
+      "rewards": "",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "CREATIONNYMPH",
+      "rewards": "60 stellar jade and one fuel",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "OMEGA",
+      "rewards": "60 stellar jade and one fuel",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "AEONAHA",
+      "rewards": "",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "hsr",
+      "code": "NS4DU8AAGXBP",
+      "rewards": "50 stellar jade and 10k credits",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "ZENLESSGIFT",
+      "rewards": "50 polychrome, two official investigator logs, three w-engine power supplies, and one bangboo algorithm module",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "HOLLOWRUN33",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "INKSHIFT33",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "LEVELUP33",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "ZZZ34SUNBRINGER",
+      "rewards": "Polychrome*60;Denny*6,666",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "INKSHIFT34",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "HOLLOWRUN34",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "LEVELUP34",
+      "rewards": "Polychrome*20;Denny*2,222",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    },
+    {
+      "game": "zzz",
+      "code": "ZZZHSRCOLLAB",
+      "rewards": "Polychrome*50",
+      "at": "2026-11-30T19:46:12Z",
+      "result": "waiting",
+      "message": "Needs the redeem login"
+    }
+  ],
+  "hi3": [
+    {
+      "code": "2B6TFBU5CUYB",
+      "rewards": "",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "BANQUETROSE",
+      "rewards": "",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "HONKAI23",
+      "rewards": "",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "V75GIFT",
+      "rewards": "",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "SHADOWSHOW",
+      "rewards": "",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "HONKAI24",
+      "rewards": "9,999 coins, one Starless Rift, and a Deepspace Anchor: First Light Trial",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "COETTFFR36",
+      "rewards": "three sodas",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "8AV7CPH0SA",
+      "rewards": "500 asterite",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "MSPBJZBLNTR2",
+      "rewards": "60 crystals",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "30KP7NTGCM",
+      "rewards": "50 crystals, 500 asterite, and one advanced skill material",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "SPARKLEGIFT",
+      "rewards": "one special outfit coupon",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "HI3NEWYEAR",
+      "rewards": "60 crystals",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "SONGQUESGIFT",
+      "rewards": "one advanced skill material",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "KIANAGIFT",
+      "rewards": "300 asterite",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "DURANDALGIFT",
+      "rewards": "one stamina potion",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "WITHKIANA",
+      "rewards": "60 crystals",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "LOVEKIANA",
+      "rewards": "60 crystals",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "C0JP1706GH",
+      "rewards": "60 crystals and one ba-dum! fiery wishing star trial card (three-day)",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "BADUMISLAND",
+      "rewards": "60 crystals, 2,888 asterite, and one ba-dum! fiery wishing star trial card (three-day)",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "MOONTUNA",
+      "rewards": "60 crystals, 2,888 asterite, one heart of the night trial card (three-day), and one haunted dusk outfit trial card (three-day)",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "DBPAFAFTME3X",
+      "rewards": "four HOHO vacation tickets and one stamina potion",
+      "seen": "2026-11-30T19:46:12Z"
+    },
+    {
+      "code": "KIANA2025",
+      "rewards": "one twin lucky stars",
+      "seen": "2026-11-30T19:46:12Z"
+    }
+  ],
+  "login": "missing",
+  "updated": "2026-11-30T19:46:12Z"
+}
