@@ -451,10 +451,8 @@
       "end": "2026-12-24",
       "rewards": "Story rewards (crystals, materials)",
       "note": "New story part, started on a Monday. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
-      "link": "https://marisaimpact.com/calendar91",
-      "wiki": "",
-      "picture": "pictures/hi-epilogue.jpg",
-      "pictureFrom": "https://i.imgur.com/iUkRh53.jpeg"
+      "link": "",
+      "wiki": ""
     },
     {
       "id": "hi-heroic",
@@ -465,10 +463,8 @@
       "end": "2026-12-24",
       "rewards": "Event rewards",
       "note": "Started on a Monday. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
-      "link": "https://marisaimpact.com/calendar91",
-      "wiki": "",
-      "picture": "pictures/hi-heroic.jpg",
-      "pictureFrom": "https://i.imgur.com/iUkRh53.jpeg"
+      "link": "",
+      "wiki": ""
     },
     {
       "id": "zz-maint34",
