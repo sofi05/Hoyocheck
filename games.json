@@ -7,7 +7,9 @@
       "short": "Genshin",
       "icon": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en",
       "checkin": "https://act.hoyolab.com/ys/event/signin-sea-v3/index.html?act_id=e202102251931481",
-      "redeem": "https://genshin.hoyoverse.com/en/gift"
+      "redeem": "https://genshin.hoyoverse.com/en/gift",
+      "iconFile": "pictures/games/genshin.png",
+      "iconFrom": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en"
     },
     {
       "id": "hsr",
@@ -15,7 +17,9 @@
       "short": "Star Rail",
       "icon": "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea&hl=en",
       "checkin": "https://act.hoyolab.com/bbs/event/signin/hkrpg/index.html?act_id=e202303301540311",
-      "redeem": "https://hsr.hoyoverse.com/gift"
+      "redeem": "https://hsr.hoyoverse.com/gift",
+      "iconFile": "pictures/games/hsr.png",
+      "iconFrom": "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea&hl=en"
     },
     {
       "id": "zzz",
@@ -23,7 +27,9 @@
       "short": "ZZZ",
       "icon": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap&hl=en",
       "checkin": "https://act.hoyolab.com/bbs/event/signin/zzz/e202406031448091.html?act_id=e202406031448091",
-      "redeem": "https://zenless.hoyoverse.com/redemption"
+      "redeem": "https://zenless.hoyoverse.com/redemption",
+      "iconFile": "pictures/games/zzz.png",
+      "iconFrom": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap&hl=en"
     },
     {
       "id": "hi3",
@@ -31,7 +37,9 @@
       "short": "HI3",
       "icon": "https://play.google.com/store/apps/details?id=com.miHoYo.bh3global&hl=en",
       "checkin": "https://act.hoyolab.com/bbs/event/signin-bh3/index.html?act_id=e202110291205111",
-      "redeem": ""
+      "redeem": "",
+      "iconFile": "pictures/games/hi3.png",
+      "iconFrom": "https://play.google.com/store/apps/details?id=com.miHoYo.bh3global&hl=en"
     }
   ]
 }
