@@ -303,7 +303,9 @@
       "note": "Continued from v9.0. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event2.png"
+      "image": "https://marisaimpact.com/images/events/91/event2.png",
+      "picture": "pictures/hi-login90a.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event2.png"
     },
     {
       "id": "hi-login90b",
@@ -316,7 +318,9 @@
       "note": "Continued from v9.0. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/90/event10.png"
+      "image": "https://marisaimpact.com/images/events/90/event10.png",
+      "picture": "pictures/hi-login90b.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/90/event10.png"
     },
     {
       "id": "hi-timecapsule",
@@ -329,7 +333,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event10.png"
+      "image": "https://marisaimpact.com/images/events/91/event10.png",
+      "picture": "pictures/hi-timecapsule.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event10.png"
     },
     {
       "id": "hi-login91",
@@ -342,7 +348,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event1.png"
+      "image": "https://marisaimpact.com/images/events/91/event1.png",
+      "picture": "pictures/hi-login91.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event1.png"
     },
     {
       "id": "hi-annivselect",
@@ -355,7 +363,9 @@
       "note": "Anniversary event. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event3.png"
+      "image": "https://marisaimpact.com/images/events/91/event3.png",
+      "picture": "pictures/hi-annivselect.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event3.png"
     },
     {
       "id": "hi-weaponselect",
@@ -368,7 +378,9 @@
       "note": "Anniversary event. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event8.png"
+      "image": "https://marisaimpact.com/images/events/91/event8.png",
+      "picture": "pictures/hi-weaponselect.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event8.png"
     },
     {
       "id": "hi-capsuleboxes",
@@ -381,7 +393,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event4.png"
+      "image": "https://marisaimpact.com/images/events/91/event4.png",
+      "picture": "pictures/hi-capsuleboxes.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event4.png"
     },
     {
       "id": "hi-raffle",
@@ -394,7 +408,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event9.png"
+      "image": "https://marisaimpact.com/images/events/91/event9.png",
+      "picture": "pictures/hi-raffle.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event9.png"
     },
     {
       "id": "hi-toyhouse",
@@ -407,7 +423,9 @@
       "note": "Main 9.1 featured event. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event5.png"
+      "image": "https://marisaimpact.com/images/events/91/event5.png",
+      "picture": "pictures/hi-toyhouse.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event5.png"
     },
     {
       "id": "hi-sena",
@@ -420,7 +438,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
       "wiki": "",
-      "image": "https://marisaimpact.com/images/events/91/event6.png"
+      "image": "https://marisaimpact.com/images/events/91/event6.png",
+      "picture": "pictures/hi-sena.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/91/event6.png"
     },
     {
       "id": "hi-epilogue",
@@ -432,7 +452,9 @@
       "rewards": "Story rewards (crystals, materials)",
       "note": "New story part, started on a Monday. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
-      "wiki": ""
+      "wiki": "",
+      "picture": "pictures/hi-epilogue.jpg",
+      "pictureFrom": "https://i.imgur.com/iUkRh53.jpeg"
     },
     {
       "id": "hi-heroic",
@@ -444,7 +466,9 @@
       "rewards": "Event rewards",
       "note": "Started on a Monday. Dates are estimates for global servers (Marisa Impact's 9.1 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar91",
-      "wiki": ""
+      "wiki": "",
+      "picture": "pictures/hi-heroic.jpg",
+      "pictureFrom": "https://i.imgur.com/iUkRh53.jpeg"
     },
     {
       "id": "zz-maint34",
@@ -458,7 +482,9 @@
       "rewards": "300 Polychromes (Inter-Knot Lv. 4 or higher before it starts)",
       "note": "Official: about 5 hours. It can end early.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.4"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.4",
+      "picture": "pictures/zz-maint34.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Splashscreen_The_Finality_of_the_Day.png/revision/latest/scale-to-width-down/1200?cb=20261201092137"
     },
     {
       "id": "gi-maint73",
