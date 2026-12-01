@@ -2,16 +2,17 @@ name: HoyoCheck
 
 on:
   schedule:
-    - cron: "5 16 * * *"     # 13:05 in Brazil: daily check-in (and codes)
+    - cron: "30 16 * * *"    # 13:30 in Brazil: daily check-in (after the Google script) and codes
+    - cron: "30 23 * * *"    # 20:30 in Brazil: second try for games that failed
     - cron: "35 */3 * * *"   # every 3 hours: new codes
   push:
-    paths: ["run.txt"]       # changing run.txt runs both (lets Claude start a test run)
+    paths: ["run.txt", "events.json"]   # run.txt: test run · events.json: fetch pictures
   workflow_dispatch:
     inputs:
       job:
         description: What to run
         type: choice
-        options: [both, checkin, codes]
+        options: [both, checkin, retry, codes, pictures]
         default: both
 
 permissions:
@@ -31,27 +32,46 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: What changed
+        id: what
+        uses: dorny/paths-filter@v3
+        if: github.event_name == 'push'
+        with:
+          filters: |
+            events: events.json
+            run: run.txt
+
       - name: Daily check-in
-        if: github.event.schedule == '5 16 * * *' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.job != 'codes')
+        if: github.event.schedule == '30 16 * * *' || steps.what.outputs.run == 'true' || (github.event_name == 'workflow_dispatch' && (inputs.job == 'both' || inputs.job == 'checkin'))
         env:
           HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python3 scripts/hoyo.py checkin
 
+      - name: Second try
+        if: github.event.schedule == '30 23 * * *' || (github.event_name == 'workflow_dispatch' && inputs.job == 'retry')
+        env:
+          HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
+        run: python3 scripts/hoyo.py retry
+
       - name: Codes
-        if: always() && (github.event_name != 'workflow_dispatch' || inputs.job != 'checkin')
+        if: always() && (github.event.schedule == '30 16 * * *' || github.event.schedule == '35 */3 * * *' || steps.what.outputs.run == 'true' || (github.event_name == 'workflow_dispatch' && (inputs.job == 'both' || inputs.job == 'codes')))
         env:
           HOYOLAB_COOKIE: ${{ secrets.HOYOLAB_COOKIE }}
           HOYOVERSE_COOKIE: ${{ secrets.HOYOVERSE_COOKIE }}
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python3 scripts/hoyo.py codes
+
+      - name: Event pictures
+        if: always() && (steps.what.outputs.events == 'true' || github.event.schedule == '30 16 * * *' || (github.event_name == 'workflow_dispatch' && inputs.job == 'pictures'))
+        run: |
+          pip install -q pillow
+          python3 scripts/pictures.py
 
       - name: Save results for the app
         if: always()
         run: |
           git config user.name "hoyocheck"
           git config user.email "hoyocheck@users.noreply.github.com"
-          git add status
+          git add status pictures events.json 2>/dev/null || git add status
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -q -m "Results $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull -q --rebase && git push -q

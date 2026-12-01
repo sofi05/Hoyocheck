@@ -8,7 +8,8 @@ Runs on GitHub Actions. Logins come from the repo's secrets (never printed):
 Results go to status/checkin.json and status/codes.json for the Pocket Hub app.
 They hold only results (done / failed, codes tried), never UIDs or names.
 
-    python3 scripts/hoyo.py checkin
+    python3 scripts/hoyo.py checkin   # 13:30 Brazil
+    python3 scripts/hoyo.py retry     # 20:30 Brazil, only games that failed
     python3 scripts/hoyo.py codes
 """
 import json
@@ -118,27 +119,49 @@ def request(url, cookie, method="GET", params=None, body=None, headers=None, ori
 
 # ---------------------------------------------------------------- check-in
 
-def checkin():
+def hoyo_day():
+    """HoYoLAB's day starts at 00:00 UTC+8 (13:00 in Brazil)."""
+    return datetime.fromtimestamp(time.time() + 8 * 3600, timezone.utc).strftime("%Y-%m-%d")
+
+
+def checkin(retry=False):
+    """First run (13:30 Brazil): checks every game. "Already checked in" means the Google
+    script did it; "Checked in" means it hadn't, so this one did.
+    Retry run (20:30): only tries games that didn't work earlier today."""
     cookie = clean_cookie(os.environ.get("HOYOLAB_COOKIE"))
-    out = {"updated": now(), "games": {}}
+    day = hoyo_day()
+    prev = load("checkin.json", {})
+    same_day = prev.get("day") == day
+    out = {"updated": now(), "day": day, "final": bool(retry), "games": {}}
     if not cookie:
         out["error"] = "The HOYOLAB_COOKIE secret is missing"
         save("checkin.json", out)
         say("No HOYOLAB_COOKIE secret")
         return 1
-    bad = 0
+    bad = []
     for g in GAMES:
+        old = (prev.get("games") or {}).get(g) if same_day else None
+        if retry and old and old.get("result") in ("done", "none"):
+            out["games"][g] = old
+            say("%-9s %s (from earlier)" % (NAMES[g], old["result"]))
+            continue
         c = CHECKIN[g]
         extra = c.get("headers", {})
         r = request(c["url"] + c["sign"], cookie, "POST", params={"lang": "en-us"}, body={"act_id": c["act"]}, headers=extra)
         rc = r.get("retcode")
         data = r.get("data") or {}
+        by = None
         if rc == 0 and isinstance(data, dict) and (data.get("gt_result") or {}).get("is_risk"):
             res, msg = "failed", "HoYoLAB asked for a captcha"
         elif rc == 0:
-            res, msg = "done", "Checked in"
+            res, msg = "done", "Checked in by GitHub" + (" (second try)" if retry else "")
+            by = "github"
         elif rc == -5003:
-            res, msg = "done", "Already checked in today"
+            res = "done"
+            if old and old.get("by"):
+                by, msg = old["by"], old.get("message", "Checked in")
+            else:
+                by, msg = "google", "Already checked in (your Google script)"
         elif rc in LOGIN_CODES:
             res, msg = "failed", "Login expired or wrong"
         elif rc == -10002:
@@ -149,14 +172,12 @@ def checkin():
         info = request(c["url"] + c["info"], cookie, params={"lang": "en-us", "act_id": c["act"]}, headers=extra)
         if info.get("retcode") == 0 and isinstance(info.get("data"), dict):
             days = info["data"].get("total_sign_day")
-        out["games"][g] = {"result": res, "message": msg, "days": days, "at": now()}
+        out["games"][g] = {"result": res, "by": by, "message": msg, "days": days, "at": now()}
         say("%-9s %s - %s" % (NAMES[g], res, msg))
         if res == "failed":
-            bad += 1
+            bad.append(g)
         time.sleep(2)
     save("checkin.json", out)
-    notify_discord("Check-in: " + ", ".join("%s %s" % (NAMES[g], "✓" if v["result"] == "done" else ("–" if v["result"] == "none" else "✗"))
-                                            for g, v in out["games"].items()), bad > 0)
     return 0
 
 
@@ -279,25 +300,14 @@ def codes():
     state["login"] = login
     state["updated"] = now()
     save("codes.json", state)
-    if redeemed:
-        notify_discord("Codes redeemed: " + ", ".join(redeemed), False)
-    if hi3_new:
-        notify_discord("New HI3 code" + ("s" if len(hi3_new) > 1 else "") + ": " + ", ".join(c["code"] for c in hi3_new), False)
     say("Login for redeeming: %s · new codes: %d · new HI3 codes: %d" % (login, len(new_list), len(hi3_new)))
     return 0
 
 
-def notify_discord(text, important):
-    hook = os.environ.get("DISCORD_WEBHOOK")
-    if not hook:
-        return
-    try:
-        body = json.dumps({"content": ("⚠️ " if important else "") + text}).encode()
-        urllib.request.urlopen(urllib.request.Request(hook, data=body, headers={"Content-Type": "application/json", "User-Agent": UA}), timeout=15)
-    except Exception:
-        say("Discord message failed")
-
-
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "checkin"
-    sys.exit(checkin() if what == "checkin" else codes())
+    if what == "checkin":
+        sys.exit(checkin())
+    if what == "retry":
+        sys.exit(checkin(retry=True))
+    sys.exit(codes())
