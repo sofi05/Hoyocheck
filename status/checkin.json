@@ -1,5 +1,29 @@
 {
-  "updated": "2026-11-30T19:46:10Z",
-  "games": {},
-  "error": "The HOYOLAB_COOKIE secret is missing"
+  "updated": "2026-12-01T02:39:23Z",
+  "games": {
+    "genshin": {
+      "result": "done",
+      "message": "Already checked in today",
+      "days": 1,
+      "at": "2026-12-01T02:39:25Z"
+    },
+    "hsr": {
+      "result": "done",
+      "message": "Already checked in today",
+      "days": 1,
+      "at": "2026-12-01T02:39:28Z"
+    },
+    "zzz": {
+      "result": "done",
+      "message": "Already checked in today",
+      "days": 1,
+      "at": "2026-12-01T02:39:31Z"
+    },
+    "hi3": {
+      "result": "done",
+      "message": "Already checked in today",
+      "days": 1,
+      "at": "2026-12-01T02:39:34Z"
+    }
+  }
 }
