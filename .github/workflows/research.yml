@@ -1,0 +1,24 @@
+name: Research pages
+
+on:
+  push:
+    paths: ["research.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the listed pages
+        run: python3 scripts/research.py "$RUNNER_TEMP/pages" | tee "$RUNNER_TEMP/pages/_log.txt" || true
+      - name: Put them on the research branch
+        run: |
+          cd "$RUNNER_TEMP/pages"
+          git init -q -b research
+          git add -A
+          git -c user.name=hoyocheck -c user.email=hoyocheck@users.noreply.github.com commit -q -m "Pages $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" research
