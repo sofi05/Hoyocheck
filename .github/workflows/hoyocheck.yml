@@ -6,7 +6,7 @@ on:
     - cron: "30 23 * * *"    # 20:30 in Brazil: second try for games that failed
     - cron: "35 */3 * * *"   # every 3 hours: new codes
   push:
-    paths: ["run.txt", "events.json"]   # run.txt: test run · events.json: fetch pictures
+    paths: ["run.txt", "events.json", "games.json"]   # run.txt: test run · events/games: fetch pictures
   workflow_dispatch:
     inputs:
       job:
@@ -38,7 +38,9 @@ jobs:
         if: github.event_name == 'push'
         with:
           filters: |
-            events: events.json
+            events:
+              - events.json
+              - games.json
             run: run.txt
 
       - name: Daily check-in
@@ -71,7 +73,7 @@ jobs:
         run: |
           git config user.name "hoyocheck"
           git config user.email "hoyocheck@users.noreply.github.com"
-          git add status pictures events.json 2>/dev/null || git add status
+          git add status pictures events.json games.json 2>/dev/null || git add status
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -q -m "Results $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull -q --rebase && git push -q

@@ -63,7 +63,48 @@ def save_jpeg(raw, path):
     im.save(path, "JPEG", quality=84, optimize=True)
 
 
+def game_icons():
+    """games.json: each game's "icon" is a store page (its share picture is the app icon) or a picture link."""
+    path = os.path.join(ROOT, "games.json")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        doc = json.load(f)
+    out_dir = os.path.join(PICS, "games")
+    os.makedirs(out_dir, exist_ok=True)
+    changed = False
+    for g in doc.get("games", []):
+        gid = g.get("id", "")
+        if not re.match(r"^[a-z0-9_-]+$", gid) or not g.get("icon"):
+            continue
+        out = os.path.join(out_dir, gid + ".png")
+        if os.path.exists(out) and g.get("iconFile") and g.get("iconFrom") == g["icon"]:
+            continue
+        try:
+            src = g["icon"]
+            raw = get(src, binary=True)
+            if raw[:1] == b"<" or b"<html" in raw[:500].lower():
+                src = og_image(src)
+                raw = get(src, binary=True)
+            from PIL import Image
+            im = Image.open(io.BytesIO(raw)).convert("RGBA")
+            side = min(im.width, im.height)
+            im = im.crop(((im.width - side) // 2, (im.height - side) // 2, (im.width + side) // 2, (im.height + side) // 2)).resize((128, 128))
+            im.save(out, "PNG", optimize=True)
+            g["iconFile"] = "pictures/games/%s.png" % gid
+            g["iconFrom"] = g["icon"]
+            changed = True
+            print("icon for", gid)
+        except Exception as x:
+            print("  icon %s: %s" % (gid, type(x).__name__))
+    if changed:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+
+
 def main():
+    game_icons()
     with open(EVENTS, encoding="utf-8") as f:
         doc = json.load(f)
     os.makedirs(PICS, exist_ok=True)
