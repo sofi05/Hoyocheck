@@ -12,7 +12,9 @@
       "rewards": "560 primogems + Mitya ascension materials if both acts are done by the deadline",
       "note": "\"Hour of Ruin\" and \"A Yesterday Sent From Beyond\". Needs AR 18; Act V also needs the World Quest \"To the Kristall City\". Deadline 15 Dec, server time.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.2"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.2",
+      "picture": "pictures/gi-aq72.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Splashscreen_Hour_of_Ruin.png/revision/latest/scale-to-width-down/1200?cb=20261104052204"
     },
     {
       "id": "gi-defense",
@@ -24,7 +26,9 @@
       "rewards": "Up to 910 primogems, a free 4★ character of your choice, materials",
       "note": "Main 7.2 event.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/The_Grand_Defense:_Defy_the_Unjust_Judgment"
+      "wiki": "https://genshin-impact.fandom.com/wiki/The_Grand_Defense:_Defy_the_Unjust_Judgment",
+      "picture": "pictures/gi-defense.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/3/34/The_Grand_Defense_Defy_the_Unjust_Judgment.png/revision/latest?cb=20261102042153"
     },
     {
       "id": "gi-leyline",
@@ -60,7 +64,9 @@
       "rewards": "420 primogems, materials",
       "note": "Some sites list this slot as \"Frames of Fierce Splendor\".",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Carefree_Snowball_Fight"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Carefree_Snowball_Fight",
+      "picture": "pictures/gi-snowball.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Carefree_Snowball_Fight.png/revision/latest?cb=20261020020238"
     },
     {
       "id": "gi-stress",
@@ -72,7 +78,9 @@
       "rewards": "420 primogems, materials",
       "note": "",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Stress_Block_Smashing_Project"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Stress_Block_Smashing_Project",
+      "picture": "pictures/gi-stress.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/e/ee/Stress_Block_Smashing_Project.png/revision/latest?cb=20261118041400"
     },
     {
       "id": "gi-stygian",
@@ -84,7 +92,9 @@
       "rewards": "Up to 450 primogems, materials",
       "note": "",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-11-11"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-11-11",
+      "picture": "pictures/gi-stygian.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/b/b0/Stygian_Onslaught_2025-10-29.png/revision/latest?cb=20251027040639"
     },
     {
       "id": "sr-comp47",
@@ -96,7 +106,9 @@
       "rewards": "300 stellar jade",
       "note": "In your in-game mail. Claim by 11 Dec 23:59 (UTC+8).",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.7"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.7",
+      "picture": "pictures/sr-comp47.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Splash_Screen_Now%2C_Lay_Laughter_to_All_Stars.png/revision/latest/scale-to-width-down/1200?cb=20261109064423"
     },
     {
       "id": "sr-fluffy",
@@ -108,7 +120,9 @@
       "rewards": "Stellar jade, materials (amount not listed yet)",
       "note": "Unlocks at Trailblaze Level 21. Exact start date not confirmed.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/The_Fluffy_Movie:_Overheated"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/The_Fluffy_Movie:_Overheated",
+      "picture": "pictures/sr-fluffy.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/2/24/Event_The_Fluffy_Movie_Overheated.png/revision/latest/scale-to-width-down/1200?cb=20261110211418"
     },
     {
       "id": "sr-gala",
@@ -120,7 +134,9 @@
       "rewards": "Stellar jade, materials",
       "note": "Exact start date not confirmed.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Interastral_Peace_Gala:_Road_to_Fame"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Interastral_Peace_Gala:_Road_to_Fame",
+      "picture": "pictures/sr-gala.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/c7/Event_Interastral_Peace_Gala_Road_to_Fame.png/revision/latest/scale-to-width-down/1200?cb=20261110211416"
     },
     {
       "id": "sr-gifts47",
@@ -132,7 +148,9 @@
       "rewards": "Free pick of one + an Affinitive Eidolon, 20 Star Rail Special Passes from check-ins, Golden Companion Spirit, outfit",
       "note": "From \"Grab Your Opening Gifts\". 4.7 ends 23 Dec (UTC+8), so 22 Dec your time.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Magic_Invitation"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Magic_Invitation",
+      "picture": "pictures/sr-gifts47.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/74/Event_Magic_Invitation.png/revision/latest/scale-to-width-down/1200?cb=20261111055532"
     },
     {
       "id": "sr-myriad",
@@ -144,7 +162,9 @@
       "rewards": "An Affinitive Eidolon for Acheron, Imbibitor Lunae or Jing Yuan",
       "note": "Exact start date not confirmed.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Myriad_Symphony"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Myriad_Symphony",
+      "picture": "pictures/sr-myriad.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/c/ca/Event_Myriad_Symphony.png/revision/latest/scale-to-width-down/1200?cb=20261111050751"
     },
     {
       "id": "sr-phantasia",
@@ -156,7 +176,9 @@
       "rewards": "Aha's \"Star Lotto\" outfit",
       "note": "Exact start date not confirmed.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Cosmic_Aesthetics:_Phantasia_Showstage"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Cosmic_Aesthetics:_Phantasia_Showstage",
+      "picture": "pictures/sr-phantasia.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/94/Event_Cosmic_Aesthetics_Phantasia_Showstage.png/revision/latest/scale-to-width-down/1200?cb=20261111024315"
     },
     {
       "id": "sr-recon",
@@ -168,7 +190,9 @@
       "rewards": "A full set of max-level 5★ relics (daily missions)",
       "note": "Exact start date not confirmed.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Relic_Recon/2026-11-11"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Relic_Recon/2026-11-11",
+      "picture": "pictures/sr-recon.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ec/Event_Relic_Recon.png/revision/latest/scale-to-width-down/1200?cb=20251105025213"
     },
     {
       "id": "zz-angels",
@@ -180,7 +204,9 @@
       "rewards": "Outfits for Nangong Yu, Aria and Sunna (by finishing the linked events)",
       "note": "End date from an older listing, so double-check in game.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Angels_Support_Operation"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Angels_Support_Operation",
+      "picture": "pictures/zz-angels.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d1/Event_Angels_Support_Operation.png/revision/latest/scale-to-width-down/1200?cb=20260908095710"
     },
     {
       "id": "zz-crow",
@@ -192,7 +218,9 @@
       "rewards": "Tuning Calibrator, polychromes, materials, a limited title",
       "note": "Ends 29 Nov 16:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Trails_of_the_Hobbling_Crow"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Trails_of_the_Hobbling_Crow",
+      "picture": "pictures/zz-crow.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/9c/Event_Trails_of_the_Hobbling_Crow.png/revision/latest/scale-to-width-down/1200?cb=20261112104939"
     },
     {
       "id": "zz-databounty",
@@ -204,7 +232,9 @@
       "rewards": "Double Agent and W-Engine materials from Combat Simulation, daily limit",
       "note": "",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3",
+      "picture": "pictures/zz-databounty.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d5/Splashscreen_Journey_to_the_Sky.png/revision/latest/scale-to-width-down/1200?cb=20261020080748"
     },
     {
       "id": "zz-ennah",
@@ -216,7 +246,9 @@
       "rewards": "10 Boopons",
       "note": "Ends 1 Dec 03:59 (UTC+8) = 30 Nov 16:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3",
+      "picture": "pictures/zz-ennah.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d5/Splashscreen_Journey_to_the_Sky.png/revision/latest/scale-to-width-down/1200?cb=20261020080748"
     },
     {
       "id": "zz-program",
@@ -228,7 +260,9 @@
       "rewards": "10 Encrypted Master Tapes",
       "note": "Ends 30 Nov 16:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program",
+      "picture": "pictures/zz-program.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/6e/Event_All-New_Program_1.1.png/revision/latest/scale-to-width-down/1200?cb=20240815045000"
     },
     {
       "id": "zz-repair",
@@ -240,7 +274,9 @@
       "rewards": "Polychromes, boopons, materials",
       "note": "Ends 30 Nov 03:59 (UTC+8) = 29 Nov 16:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.3",
+      "picture": "pictures/zz-repair.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d5/Splashscreen_Journey_to_the_Sky.png/revision/latest/scale-to-width-down/1200?cb=20261020080748"
     },
     {
       "id": "zz-spooky",
@@ -252,7 +288,9 @@
       "rewards": "Angels of Delusion outfit (clear all Mission Mode stages), A-rank W-Engine Candlelit Scheme",
       "note": "Ends 29 Nov 16:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Spooky_Funhouse_Tales"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Spooky_Funhouse_Tales",
+      "picture": "pictures/zz-spooky.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d7/Event_Spooky_Funhouse_Tales.png/revision/latest/scale-to-width-down/1200?cb=20261020071327"
     }
   ]
 }
