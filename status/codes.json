@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "hsr",
+      "code": "7B4VU9SSYEVT",
+      "rewards": "",
+      "at": "2026-12-02T14:03:40Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "zzz",
       "code": "3BRINGER1202",
       "rewards": "Polychrome*120",
@@ -336,5 +344,5 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-02T11:15:11Z"
+  "updated": "2026-12-02T14:03:47Z"
 }
