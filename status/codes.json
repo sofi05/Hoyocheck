@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "zzz",
+      "code": "3BRINGER1202",
+      "rewards": "Polychrome*120",
+      "at": "2026-12-02T11:15:05Z",
+      "result": "failed",
+      "message": "Your current region is not eligible for the use of this redemption code."
+    },
+    {
       "game": "genshin",
       "code": "PJ2KEBRAYSRM",
       "rewards": "Primogem*60;Adventurer's Experience*5",
@@ -306,5 +314,5 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-01T10:08:59Z"
+  "updated": "2026-12-02T11:15:11Z"
 }
