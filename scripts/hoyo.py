@@ -291,7 +291,9 @@ def codes():
     # HI3 has no web redeem: just list new codes for the app
     hi3 = fetch_codes("honkai3rd")
     seen = {x["code"].upper() for x in state.get("hi3", [])}
-    hi3_new = [{"code": c["code"], "rewards": c["rewards"], "seen": now()} for c in (hi3 or []) if c["code"].upper() not in seen]
+    first = not state.get("hi3")  # the very first list is old codes, not new ones
+    hi3_new = [dict({"code": c["code"], "rewards": c["rewards"], "seen": now()}, **({"old": True} if first else {}))
+               for c in (hi3 or []) if c["code"].upper() not in seen]
 
     keep = [x for x in state.get("codes", []) if not (x.get("result") == "waiting" and any(
         n["game"] == x["game"] and n["code"].upper() == x["code"].upper() for n in new_list))]
