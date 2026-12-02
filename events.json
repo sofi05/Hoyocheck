@@ -494,7 +494,9 @@
       "rewards": "Usually 300 primogems (60 per hour of downtime)",
       "note": "Expected date: HoYoverse hasn't announced it yet. The maintenance notice usually comes 2 days before.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.3"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.3",
+      "picture": "pictures/gi-maint73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/0/0a/Version_7.3_Special_Program_Announcement.png/revision/latest?cb=20261202040237"
     },
     {
       "id": "sr-maint48",
