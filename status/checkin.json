@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-02T18:21:18Z",
-  "day": "2026-12-03",
-  "final": true,
+  "updated": "2026-12-03T18:25:14Z",
+  "day": "2026-12-04",
+  "final": false,
   "games": {
     "genshin": {
       "result": "done",
       "by": "google",
       "message": "Already checked in (your Google script)",
-      "days": 3,
-      "at": "2026-12-02T18:21:18Z"
+      "days": 4,
+      "at": "2026-12-03T18:25:15Z"
     },
     "hsr": {
       "result": "done",
       "by": "google",
       "message": "Already checked in (your Google script)",
-      "days": 3,
-      "at": "2026-12-02T18:21:21Z"
+      "days": 4,
+      "at": "2026-12-03T18:25:19Z"
     },
     "zzz": {
       "result": "done",
       "by": "google",
       "message": "Already checked in (your Google script)",
-      "days": 3,
-      "at": "2026-12-02T18:21:24Z"
+      "days": 4,
+      "at": "2026-12-03T18:25:22Z"
     },
     "hi3": {
       "result": "done",
       "by": "google",
       "message": "Already checked in (your Google script)",
-      "days": 3,
-      "at": "2026-12-02T18:21:27Z"
+      "days": 4,
+      "at": "2026-12-03T18:25:25Z"
     }
   }
 }
