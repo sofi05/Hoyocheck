@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "zzz",
+      "code": "RETURN2ZZZ",
+      "rewards": "",
+      "at": "2026-12-04T08:46:19Z",
+      "result": "used",
+      "message": "Already used on your account"
+    },
+    {
       "game": "hsr",
       "code": "7B4VU9SSYEVT",
       "rewards": "",
@@ -344,5 +352,5 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-03T18:25:30Z"
+  "updated": "2026-12-04T08:46:26Z"
 }
