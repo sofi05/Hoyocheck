@@ -1,0 +1,36 @@
+{{Event Infobox
+|name              = The Final Callback 2026-12-02
+|image             = Event The Final Callback 2026-12-02.png
+|type              = In-Game
+|type2             = Audition Stage
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-01-12 14:59:59
+|recurring         = 1
+}}
+'''The Final Callback''' is an [[Audition Stage]] [[Event]] in [[Version 3.4]].
+
+==Event Details==
+* Proxies can try out Agents [[Sunbringer]] (Genesis Flare - Armorer) and [[Robin]] (Ether - Defense) in audition stages. Upon clearing the stage for the first time, Proxies can claim rewards on the results screen.
+
+==Rewards==
+{| class="fandom-table"
+!'''Trial Unit'''
+!'''Rewards'''
+|-
+|{{Card|Sunbringer}}
+|{{Card List|Polychrome*20; Official Investigator Log*5; Basic Armorer Certification Seal*10}}
+|-
+|{{Card|Robin}}
+|{{Card List|Polychrome*20; Official Investigator Log*5; Basic Defense Certification Seal*10}}
+|}
+
+'''Total Rewards:'''
+{{Card List|Polychrome*40; Official Investigator Log*10; Basic Armorer Certification Seal*10; Basic Defense Certification Seal*10}}
+
+==Other Languages==
+{{Transclude|The Final Callback|Other Languages}}
+
+==Change History==
+{{Change History|3.4}}

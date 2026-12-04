@@ -1,0 +1,34 @@
+{{About|the fourth season|the gamemode and its contents|Enigma of the Labyrinth}}
+{{Under Construction}}
+{{Event Infobox
+|name              = Enigma of the Labyrinth: Dark Dungeon Survival
+|image             = Event Enigma of the Labyrinth: Dark Dungeon Survival.png
+|type              = 
+|group             = Enigma of the Labyrinth
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_end          = 2027-01-12 05:59:59
+|time_start_offset = UTC+8
+|time_end_offset   = UTC+8
+}}
+'''Enigma of the Labyrinth: Spooky Trial''' is the third season for [[Enigma of the Labyrinth]], in [[Version 3.4]].
+
+==Other Languages==
+{{Other Languages
+|en   = Enigma of the Labyrinth: Dark Dungeon Survival
+|zhs  = 迷宫诡域：暗狱求生
+|zht  = 迷宮詭域：暗獄求生
+|ja   = 迷い路の謎：冥獄を脱して
+|ko   = 기이한 미궁: 어둠 속 생존
+|es   = Enigma del laberinto: supervivencia en la mazmorra oscura
+|fr   = Énigme du labyrinthe : Survie dans le donjon des ténèbres
+|ru   = Энигма лабиринта: Выжить в темнице
+|th   = เขาวงกตพิศวง: ฝ่าแดนคุกทมิฬ
+|vi   = Mê Cung Quỷ Vực: Sinh Tồn Trong Ngục Tối
+|de   = Enigma des Irrgartens: Überleben im Dunkelkerker
+|id   = Labirin Misterius: Bertahan di Penjara Gelap
+|pt   = Enigma do Labirinto: Sobrevivência na Masmorra Sombria
+}}
+
+==Change History==
+{{Change History|3.4}}

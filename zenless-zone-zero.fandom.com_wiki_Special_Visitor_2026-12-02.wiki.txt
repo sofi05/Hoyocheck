@@ -1,0 +1,33 @@
+{{Event Infobox
+|name              = Special Visitor
+|image             = Event Special Visitor 2026-12-02.png
+|type              = In-Game
+|group             = Special Visitor
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-02-24 05:59:59
+|time_end_offset   = GMT+8
+|link              = https://www.hoyolab.com/article/47619805
+}}
+'''Special Visitor''' is an [[Event]] released in [[Version 3.4]].
+
+==Event Details==
+===Event Duration===
+* After the Version 3.4 update &mdash; 2027/02/24 05:59 (UTC+8)
+
+===Requirements===
+* Reach [[Inter-Knot Lv.]] 5, and unlock the Event feature in the [[Main Story]] [[Prologue]] "[[The Hare and the Proxy]]"
+
+==Event Details==
+* During the "Special Visitor" event, log in to obtain the limited S-Rank Agent [[Robin]] and receive upgrade supplies that will level up your Agent to Lv. 40, along with a [[Yunkui Tales]] 2-piece Drive Disc set and a [[Bunny in Wonderland]] 4-piece Drive Disc set!
+** Drive Discs obtained from the event will be automatically locked (manually unlock them to dismantle), and the Main Stats will be the recommended stats for the Agent.
+
+==Rewards==
+{{Card List|Agent Focus: Robin*1;Prototype Seal*100;Senior Investigator Log*75;Denny*200,000; Yunkui Tales*2; Bunny in Wonderland*4}}
+
+==Other Languages==
+{{Transclude|Special Visitor Event|Other Languages}}
+
+==Change History==
+{{Change History|3.4}}

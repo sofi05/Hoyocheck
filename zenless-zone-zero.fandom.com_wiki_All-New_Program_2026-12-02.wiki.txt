@@ -1,0 +1,47 @@
+{{Event Infobox
+|name              = All-New Program
+|image             = Event All-New Program 3.4.png
+|type              = In-Game
+|group             = Check-In
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-01-12 03:59:59
+|link              = https://www.hoyolab.com/article/47619881
+}}
+{{Description|See you on the Exclusive Channel, my new friend!}}
+'''All-New Program''' is a [[Check-In Event]] in [[Version 3.4]].
+
+==Event Details==
+===Duration===
+* After the Version 3.4 update &ndash; 2027/01/12 03:59 (server time)
+
+===Requirements===
+* Reach [[Inter-Knot Lv.]] 5, and unlock the Event feature in the Main Story Prologue "[[The Hare and the Proxy]]"
+
+===Details===
+* During the "All-New Program" event, log in for seven days to obtain {{Item|Encrypted Master Tape|x=10}}.
+* After all rewards are claimed, the event page will be closed at 04:00 on the following day (server time).
+
+==Rewards==
+{{Card List|1=<!--
+   -->Encrypted Master Tape*1 {caption:Day 1};<!--
+   -->Encrypted Master Tape*1 {caption:Day 2};<!--
+   -->Encrypted Master Tape*2 {caption:Day 3};<!--
+   -->Encrypted Master Tape*1 {caption:Day 4};<!--
+   -->Encrypted Master Tape*1 {caption:Day 5};<!--
+   -->Encrypted Master Tape*1 {caption:Day 6};<!--
+   -->Encrypted Master Tape*3 {caption:Day 7}
+}}
+
+===Total Rewards===
+{{Event Rewards
+|Encrypted Master Tape = 10
+|sort                  = Encrypted Master Tape
+}}
+
+==Other Languages==
+{{Transclude|All-New Program|Other Languages}}
+
+==Change History==
+{{Change History|3.4}}

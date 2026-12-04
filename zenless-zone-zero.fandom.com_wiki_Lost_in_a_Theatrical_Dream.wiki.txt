@@ -1,0 +1,64 @@
+{{Stub}}
+{{Event Infobox
+|name              = Lost in a Theatrical Dream
+|image             = Event Lost in a Theatrical Dream.png
+|type              = In-Game
+|group             = Flagship
+|group2            =
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-01-12 03:59:59
+|link              = https://www.hoyolab.com/article/47610417
+|reward            = Pom-Pom
+|rewardType        = Bangboo
+|ridu_chron        = yes
+}}
+{{Description|A "celebrity" no one knows, seemingly from the vast cosmos...<br>A "script" with an ending long since written, vanishing without a trace, like a dream.}}
+'''Lost in a Theatrical Dream''' is an In-Game [[Event]] in [[Version 3.4]].
+
+==Event Details==
+===Duration===
+* After the Version 3.4 update &mdash; 2027/01/12 03:59 (server time)
+
+===Requirements===
+* Reach [[Inter-Knot Lv.]] 20 and complete [[Main Story]] Chapter 1 - Intermission to participate
+
+===Overview===
+* After the event begins, Proxies can complete the filming for "Ere Prophecy Ends" with [[Kafka]] and [[Robin]].
+* Complete the limited-time reward missions to obtain the crossover-exclusive Bangboo [[Pom-Pom]], [[Hamster Cage Pass]], the event-exclusive title "The Hunt Begins", [[Polychrome]]s, and various upgrade materials.
+** Complete Main Story Season 3 Chapter 5 "[[The Finality of the Day]]" for the best experience.
+
+==Permanent Event Details==
+* Once the event period is over, events with the [[Ridu Chronicles]] tag will be added to Events - Polychrome Progress - Polychrome Guide. Proxies can continue playing the event content in Polychrome Guide.
+* Limited-time rewards cannot be claimed after the event is over. Please be aware of event times and claim your rewards promptly.
+
+==Reward Preview==
+{{Card List|Pom-Pom; Title*The Hunt Begins; Hamster Cage Pass; Polychrome; Original Chip; Senior Investigator Log; W-Engine Energy Module; Bangboo System Widget; Inter-Knot Credit}}
+
+==Gallery==
+<gallery>
+Lost in a Theatrical Dream Exclusive Rewards.gif|"Lost in a Theatrical Dream" Exclusive Rewards
+</gallery>
+<!--
+==New Eridu City Fund==
+-->
+==Other Languages==
+{{Other Languages
+|en   = Lost in a Theatrical Dream
+|zhs  = 戏梦不知归处
+|zht  = 戲夢不知歸處
+|ja   = 泡沫の劇はいずこへ帰る
+|ko   = 연극 같은 꿈에 빠지다
+|es   = Perdidos en un sueño teatral
+|fr   = Perdues dans un rêve théâtral
+|ru   = Без места в титрах
+|th   = บทละครแห่งฝันที่ไม่รู้ทางกลับ
+|vi   = Lạc Lối Trong Mộng Kịch
+|de   = Verloren in einem theatralischen Traum
+|id   = Tidak Ada Tempat untuk Mimpi
+|pt   = Perdidos em um Sonho Teatral
+}}
+
+==Change History==
+{{Change History|3.4}}

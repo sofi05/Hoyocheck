@@ -1,0 +1,66 @@
+{{Event Infobox
+|name              = Potential Hypothesis: Thundering Feather
+|image             = Event Potential Hypothesis Thundering Feather.png
+|type              = In-Game
+|group             = Potential Hypothesis
+|group2            =
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-01-13 05:59:59
+|link              = https://www.hoyolab.com/article/47620104
+}}
+<!--{{Description| }}-->
+'''Potential Hypothesis: Thundering Feather''' is an In-Game [[Event]] in [[Version 3.4]].
+
+==Event Details==
+===Duration===
+* After the Version 3.4 update &mdash; 2027/01/13 05:59 (UTC+8)
+
+===Overview===
+* During the event, Proxies can use designated squad formations to repeatedly experience Agent gameplay before potential activation through the trial stage Cooperative Exercise and Agent gameplay after potential activation through the trial stage Potential Hypothesis.
+* In trial stages, your squad, Agents' W-Engines, and Drive Discs cannot be changed.
+
+===Event Rewards===
+* After completing the Potential Hypothesis stage challenge for the first time, you can automatically claim the trial stage rewards on the stage clear screen. Each trial stage reward can only be claimed once during the event.
+
+==Reward Preview==
+{{Card List|Polychrome;Daily Performance}}
+
+==Reward Table==
+{| class="wikitable" style="text-align:center;"
+|-
+! Agent
+| {{Card|Ju Fufu}}
+| {{Card|Vivian Banshee}}
+|-
+! Reward
+| {{Card List|mini=1|Polychrome*20;Daily Performance*500}}
+| {{Card List|mini=1|Polychrome*20;Daily Performance*500}}
+|}
+
+===Total===
+{{Event Rewards
+|Polychrome = 40
+|Daily Performance = 1,000
+|sort = Polychrome; Daily Performance}}
+
+==Other Languages==
+{{Other Languages
+|en   = Potential Hypothesis: Thundering Feather
+|zhs  = 潜能预演・惊雷飞羽
+|zht  = 潛能預演・驚雷飛羽
+|ja   = ポテンシャル予行・大侠と淑女
+|ko   = 잠재력 예행・뇌성의 깃털
+|es   = Hipótesis potencial: Plumaje tormentoso
+|fr   = Hypothèse potentielle : Plume tonitruante
+|ru   = Проявление потенциала: Рык и перья
+|th   = จำลองศักยภาพ: ขนนกอสนี
+|vi   = Diễn Tập Tiềm Năng - Kinh Lôi Phi Vũ
+|de   = Potenzialhypothese: Donnernde Feder
+|id   = Hipotesis Potensi - Helai Gemuruh
+|pt   = Simulação de Potencial: Pluma Trovejante
+}}
+
+==Change History==
+{{Change History|3.4}}

@@ -1,0 +1,126 @@
+{{Event Infobox
+|name              = Filmgoer Thank-You Gift
+|image             = Event Filmgoer Thank-You Gift 2026-12-02.png
+|type              = In-Game
+|group             = 
+|time_known        = yes
+|time_start        = 2026-12-02 11:00:00
+|time_start_offset = GMT+8
+|time_end          = 2027-01-13 05:59:59
+|link              = https://www.hoyolab.com/article/47607877
+}}
+'''Filmgoer Thank-You Gift''' is an [[Event]] in [[Version 3.4]].
+
+==Event Details==
+===Duration===
+* After the Version 3.4 update &mdash; 2027/01/13 05:59 (UTC+8)
+
+===Overview===
+* During the event, purchasing [[Monochrome]]s, [[New Eridu City Fund]], cash-bought Gifts, and [[Inter-Knot Membership]]s all give specific amounts of [[commemorative ticket stub]]s. Accumulating commemorative ticket stubs will unlock corresponding rewards.
+* During the event, the maximum number of commemorative ticket stubs you can obtain is 15,000.
+* The commemorative ticket stub is a limited-time event item that can only be obtained and used during this event. It will be removed once the event ends.
+
+==[Obtaining Commemorative Ticket Stubs Details]==
+===I. Obtaining from Monochrome Market===
+* {{Item|Monochrome|x=60}} - {{Item|Commemorative Ticket Stub|x=60}}
+* {{Item|Monochrome|x=300}} - {{Item|Commemorative Ticket Stub|x=300}}
+* {{Item|Monochrome|x=980}} - {{Item|Commemorative Ticket Stub|x=980}}
+* {{Item|Monochrome|x=1,980}} - {{Item|Commemorative Ticket Stub|x=1,980}}
+* {{Item|Monochrome|x=3,280}} - {{Item|Commemorative Ticket Stub|x=3,280}}
+* {{Item|Monochrome|x=6,480}} - {{Item|Commemorative Ticket Stub|x=6,480}}
+※ Monochromes obtained from the first-purchase double bonus and bonus Monochromes will not be counted for commemorative ticket stubs progress.
+
+===II. Obtaining from New Eridu City Fund===
+* Growth Plan - {{Item|Commemorative Ticket Stub|x=680}}
+* Premium Plan - {{Item|Commemorative Ticket Stub|x=1,280}}
+* Plan Upgrade - {{Item|Commemorative Ticket Stub|x=780}}
+
+===III. Obtaining from Inter-Knot Membership===
+* Inter-Knot Membership ×1 - {{Item|Commemorative Ticket Stub|x=300}}
+※ Inter-Knot Membership can no longer be purchased after its active duration exceeds 179 days.
+
+===IV. Obtaining from cash-bought Gifts===
+* Dawn Seeker's Ticket ×1 - {{Item|Commemorative Ticket Stub|x=240}}
+* Grand Vista Invitation Limited Gift ×1 - {{Item|Commemorative Ticket Stub|x=980}}
+* Hollow Foray Special Supply ×1 - {{Item|Commemorative Ticket Stub|x=120}}
+* Encore Invitation Limited Gift ×1 - {{Item|Commemorative Ticket Stub|x=980}}
+* Eridu Welcome Gift ×1 - {{Item|Commemorative Ticket Stub|x=60}}
+* Sincere Invitation Gift ×1 - {{Item|Commemorative Ticket Stub|x=300}}
+* Favored Invitation Gift ×1 - {{Item|Commemorative Ticket Stub|x=680}}
+* Exclusive Invitation Gift ×1 - {{Item|Commemorative Ticket Stub|x=980}}
+※ Gifts purchased with Monochromes will not be counted for commemorative ticket stubs progress.
+
+==Event Rewards==
+* Obtain a total of 300 commemorative ticket stubs: {{Item|Ether Battery|x=2}}
+* Obtain a total of 1,000 commemorative ticket stubs: {{Item|Tuning Calibrator|x=1}}
+* Obtain a total of 2,000 commemorative ticket stubs: Proxy Accessories "Phantom of the Night" & "Phantom of the Night", Proxy Accessories "Harmonious Resonance" & "Echoes of the Starry Sea"
+* Obtain a total of 4,000 commemorative ticket stubs: {{Item|Resonating Core|x=2}}
+* Obtain a total of 7,000 commemorative ticket stubs: Proxies can select one of the following rewards: S-Rank [[W-Engine]] [[Requiem Araneae]], S-Rank W-Engine [[Metanukimorphosis]], S-Rank W-Engine [[Roaring Fur-nace]], S-Rank W-Engine [[Heartstring Nocturne]], or {{Item|W-Engine Microcontroller Unit|x=4}} (Can be used in Collectible Exchange to redeem S-Rank W-Engine ×1)
+* Obtain a total of 10,000 commemorative ticket stubs: Proxies can select one of the following rewards: S-Rank [[Agent]] [[Yuzuha]], S-Rank Agent [[Ju Fufu]], S-Rank Agent [[Evelyn]], or {{Item|Special Invitation Letter|x=2}} (Can be used in Collectible Exchange to redeem S-Rank Agent ×1). If Proxies have already awakened all of the selected Agent's Mindscape Cinemas before claiming, you will not be able to claim that Agent and must choose a different reward
+* Obtain a total of 15,000 commemorative ticket stubs: [[Sunbringer]]-themed dynamic wallpaper "[[Waiting on a Fast Ride]]", Sunbringer-themed menu decoration set [["Shining Triple Beat" Theme]] & [["Shining Triple Beat" Pendant]], and event-exclusive dynamic namecard "[[Everwaking Daylight]]"
+※ After reaching specific tiers of event progress, claim rewards on the event page.
+※ Proxies are advised to select and claim the limited S-Rank W-Engine and limited S-Rank Agent rewards during the Version 3.4 period. If a Proxy meets the reward conditions but does not complete the selection and claim during the event period, {{Item|W-Engine Microcontroller Unit|x=4}} and {{Item|Special Invitation Letter|x=2}} will be issued after the event ends to Proxies who have met the corresponding reward requirements.
+
+==Note==
+* When the number of commemorative ticket stubs obtained has not reached the limit, commemorative ticket stubs from multiple purchases of the same item will count toward event progress.
+* Monochromes obtained through first-purchase double bonus and bonus Monochromes, Monochrome direct purchase bundles, and other top-up methods not applicable to commemorative ticket stub conversion rules will not count towards event progress.
+* Upon making a purchase through external payment methods (such as web payment center, etc.), Proxies must log into the game during the event period to complete the delivery to count towards event progress. If a Proxy completes a purchase during the event period but does not log into the game to complete the delivery, it will not count towards event progress.
+* If event rewards are obtained through illegal means or other anomalous methods, the operator reserves the right to take measures such as deducting event rewards.
+
+==Reward Table==
+{| class="wikitable"
+|-
+! Item 
+| {{Card List|Ether Battery*2}} 
+| {{Card List|Tuning Calibrator*1}}
+| {{Card List|Phantom of the Night (Wise);Phantom of the Night (Belle);Harmonious Resonance;Echoes of the Starry Sea}}
+| {{Card List|Resonating Core*2}}
+| {{Card List|Requiem Araneae;Metanukimorphosis;Roaring Fur-nace;Heartstring Nocturne;W-Engine Microcontroller Unit*4}} (choose one)
+| {{Card List|Ukinami Yuzuha;Ju Fufu;Evelyn Chevalier;Special Invitation Letter*2}} (choose one)
+| {{Card List|Dynamic Wallpaper: Waiting on a Fast Ride;"Shining Triple Beat" Theme;"Shining Triple Beat" Pendant;Everwaking Daylight}}
+|-
+! Commemorative<br/>Ticket Stub 
+| {{Item|Commemorative Ticket Stub|x=300}} 
+| {{Item|Commemorative Ticket Stub|x=1000}}  
+| {{Item|Commemorative Ticket Stub|x=2000}} 
+| {{Item|Commemorative Ticket Stub|x=4000}} 
+| {{Item|Commemorative Ticket Stub|x=7000}}
+| {{Item|Commemorative Ticket Stub|x=10000}}
+| {{Item|Commemorative Ticket Stub|x=15000}}
+|}
+
+==Total Rewards==
+{{Event Rewards
+|Dynamic Wallpaper: Waiting on a Fast Ride = 1
+|"Shining Triple Beat" Theme = 1
+|"Shining Triple Beat" Pendant = 1
+|Everwaking Daylight = 1
+|Tuning Calibrator = 1
+|Resonating Core = 2
+|Ether Battery = 2
+|Phantom of the Night (Wise) = 1
+|Phantom of the Night (Belle) = 1
+|Harmonious Resonance = 1
+|Echoes of the Starry Sea = 1
+|sort = Dynamic Wallpaper: Waiting on a Fast Ride;"Shining Triple Beat" Theme;"Shining Triple Beat" Pendant;Everwaking Daylight;Tuning Calibrator;Resonating Core;Ether Battery;Phantom of the Night (Wise);Phantom of the Night (Belle);Harmonious Resonance;Echoes of the Starry Sea
+}}
+
+==Other Languages==
+{{Other Languages
+|en   = Filmgoer Thank-You Gift
+|zhs  = 点映返礼
+|zht  = 點映返禮
+|ja   = 上映御礼
+|ko   = 시사회 답례
+|es   = Regalo de estreno
+|fr   = Cadeaux pour les mordus de pellicule
+|ru   = По заявкам зрителей
+|th   = รางวัลตอบแทนรับชมล่วงหน้า
+|vi   = Quà Đáp Lễ Điện Ảnh
+|de   = Dankesgeschenk für Kinobesucher
+|id   = Hadiah Apresiasi Penayangan
+|pt   = Presente de Agradecimento da Pré-estreia
+}}
+
+==Change History==
+{{Change History|3.4}}
