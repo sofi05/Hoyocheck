@@ -2,6 +2,14 @@
   "codes": [
     {
       "game": "genshin",
+      "code": "ANASTASYA",
+      "rewards": "Mora*20000;Hero's Wit*2;Mystic Enhancement Ore*2",
+      "at": "2026-12-04T23:27:36Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
       "code": "CRYOARCHONAFS",
       "rewards": "Primogem*100;Hero's Wit*5",
       "at": "2026-12-04T18:18:29Z",
@@ -384,5 +392,5 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-04T18:18:56Z"
+  "updated": "2026-12-04T23:27:43Z"
 }
