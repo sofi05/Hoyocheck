@@ -1,6 +1,38 @@
 {
   "codes": [
     {
+      "game": "genshin",
+      "code": "CRYOARCHONAFS",
+      "rewards": "Primogem*100;Hero's Wit*5",
+      "at": "2026-12-04T18:18:29Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
+      "code": "THEHEADMAID",
+      "rewards": "Primogem*100;Mora*50000",
+      "at": "2026-12-04T18:18:35Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
+      "code": "BDDXLL2RKD9S",
+      "rewards": "Primogem*60;Adventurer's Experience*5",
+      "at": "2026-12-04T18:18:42Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
+      "code": "THEWORLDSHELOVES",
+      "rewards": "Primogem*100;Mystic Enhancement Ore*10",
+      "at": "2026-12-04T18:18:49Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "zzz",
       "code": "RETURN2ZZZ",
       "rewards": "",
@@ -352,5 +384,5 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-04T08:46:26Z"
+  "updated": "2026-12-04T18:18:56Z"
 }
