@@ -536,7 +536,9 @@
       "rewards": "Robin (S-Rank), materials to reach Lv. 40, a 2-piece Drive Disc set",
       "note": "Just log in. Needs Inter-Knot Lv. 5.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Special_Visitor/2026-12-02"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Special_Visitor/2026-12-02",
+      "picture": "pictures/zz34-robin.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/6/66/Event_Special_Visitor_2026-12-02.png/revision/latest/scale-to-width-down/1200?cb=20261201090934"
     },
     {
       "id": "zz34-allnew",
@@ -548,7 +550,9 @@
       "rewards": "10 Encrypted Master Tapes",
       "note": "",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program/2026-12-02"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program/2026-12-02",
+      "picture": "pictures/zz34-allnew.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/ce/Event_All-New_Program_3.4.png/revision/latest/scale-to-width-down/1200?cb=20261201090038"
     },
     {
       "id": "zz34-theater",
@@ -560,7 +564,9 @@
       "rewards": "Free Bangboo Pom-Pom, Hamster Cage Pass, title \"The Hunt Begins\", Polychromes, materials",
       "note": "Film \"Ere Prophecy Ends\" with Kafka and Robin. Needs Inter-Knot Lv. 20.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Lost_in_a_Theatrical_Dream"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Lost_in_a_Theatrical_Dream",
+      "picture": "pictures/zz34-theater.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/39/Event_Lost_in_a_Theatrical_Dream.png/revision/latest/scale-to-width-down/1200?cb=20261201060000"
     },
     {
       "id": "zz34-openingact",
@@ -596,7 +602,9 @@
       "rewards": "40 Polychromes",
       "note": "Trial stages, quick to clear.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Potential_Hypothesis:_Thundering_Feather"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Potential_Hypothesis:_Thundering_Feather",
+      "picture": "pictures/zz34-potential.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/31/Event_Potential_Hypothesis_Thundering_Feather.png/revision/latest/scale-to-width-down/1200?cb=20261201102420"
     },
     {
       "id": "zz34-callback1",
@@ -608,7 +616,9 @@
       "rewards": "40 Polychromes, investigator logs, certification seals",
       "note": "Audition stages, quick to clear.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02",
+      "picture": "pictures/zz34-callback1.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/21/Event_The_Final_Callback_2026-12-02.png/revision/latest?cb=20261202061204"
     },
     {
       "id": "zz34-teaparty",
