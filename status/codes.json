@@ -259,6 +259,36 @@
   ],
   "hi3": [
     {
+      "code": "QPAS261QC8",
+      "rewards": "500 Asterite, Stamina Potion, HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
+      "code": "BV8FVTZX6K",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
+      "code": "QUBP3NCYI3",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
+      "code": "ToSenadina",
+      "rewards": "100 Crystals",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
+      "code": "DBPAFAFTME3X",
+      "rewards": "four HOHO vacation tickets and one stamina potion",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
+      "code": "KIANA2025",
+      "rewards": "one twin lucky stars",
+      "seen": "2026-12-07T10:21:14Z"
+    },
+    {
       "code": "L3SRL2HW5K",
       "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
       "seen": "2026-12-07T10:20:03Z"
@@ -391,44 +421,8 @@
       "rewards": "300 asterite",
       "seen": "2026-11-30T19:46:12Z",
       "old": true
-    },
-    {
-      "code": "DURANDALGIFT",
-      "rewards": "one stamina potion",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "WITHKIANA",
-      "rewards": "60 crystals",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "LOVEKIANA",
-      "rewards": "60 crystals",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "C0JP1706GH",
-      "rewards": "60 crystals and one ba-dum! fiery wishing star trial card (three-day)",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "BADUMISLAND",
-      "rewards": "60 crystals, 2,888 asterite, and one ba-dum! fiery wishing star trial card (three-day)",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "MOONTUNA",
-      "rewards": "60 crystals, 2,888 asterite, one heart of the night trial card (three-day), and one haunted dusk outfit trial card (three-day)",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
     }
   ],
   "login": "ok",
-  "updated": "2026-12-07T10:20:03Z"
+  "updated": "2026-12-07T10:21:14Z"
 }
