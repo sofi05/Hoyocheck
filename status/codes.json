@@ -259,6 +259,56 @@
   ],
   "hi3": [
     {
+      "code": "L3SRL2HW5K",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "ZBL0W0QI8T",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "SPECIALTREATS",
+      "rewards": "150 Crystals",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "FLAVOR1",
+      "rewards": "200 Asterite",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "FLAVOR2",
+      "rewards": "4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "FLAVOR3",
+      "rewards": "30,000 Coins",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "FLAVOR4",
+      "rewards": "1 Stamina Potion",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "KS58QWGR8W",
+      "rewards": "500 Asterite, Stamina Potion, HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "TimeAlbum",
+      "rewards": "100 Crystals",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "5T8NUPYUC2",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-07T10:20:03Z"
+    },
+    {
       "code": "2B6TFBU5CUYB",
       "rewards": "",
       "seen": "2026-11-30T19:46:12Z",
@@ -377,20 +427,8 @@
       "rewards": "60 crystals, 2,888 asterite, one heart of the night trial card (three-day), and one haunted dusk outfit trial card (three-day)",
       "seen": "2026-11-30T19:46:12Z",
       "old": true
-    },
-    {
-      "code": "DBPAFAFTME3X",
-      "rewards": "four HOHO vacation tickets and one stamina potion",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
-    },
-    {
-      "code": "KIANA2025",
-      "rewards": "one twin lucky stars",
-      "seen": "2026-11-30T19:46:12Z",
-      "old": true
     }
   ],
   "login": "ok",
-  "updated": "2026-12-07T10:19:02Z"
+  "updated": "2026-12-07T10:20:03Z"
 }
