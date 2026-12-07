@@ -259,6 +259,36 @@
   ],
   "hi3": [
     {
+      "code": "DURANDALGIFT",
+      "rewards": "one stamina potion",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
+      "code": "WITHKIANA",
+      "rewards": "60 crystals",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
+      "code": "LOVEKIANA",
+      "rewards": "60 crystals",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
+      "code": "C0JP1706GH",
+      "rewards": "60 crystals and one ba-dum! fiery wishing star trial card (three-day)",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
+      "code": "BADUMISLAND",
+      "rewards": "60 crystals, 2,888 asterite, and one ba-dum! fiery wishing star trial card (three-day)",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
+      "code": "MOONTUNA",
+      "rewards": "60 crystals, 2,888 asterite, one heart of the night trial card (three-day), and one haunted dusk outfit trial card (three-day)",
+      "seen": "2026-12-07T14:06:28Z"
+    },
+    {
       "code": "QPAS261QC8",
       "rewards": "500 Asterite, Stamina Potion, HOHO Vacation Tickets",
       "seen": "2026-12-07T10:21:14Z"
@@ -426,16 +456,19 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-07T10:21:14Z",
+  "updated": "2026-12-07T14:06:28Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
     "5T8NUPYUC2",
     "8AV7CPH0SA",
+    "BADUMISLAND",
     "BANQUETROSE",
     "BV8FVTZX6K",
+    "C0JP1706GH",
     "COETTFFR36",
     "DBPAFAFTME3X",
+    "DURANDALGIFT",
     "FLAVOR1",
     "FLAVOR2",
     "FLAVOR3",
@@ -447,6 +480,8 @@
     "KIANAGIFT",
     "KS58QWGR8W",
     "L3SRL2HW5K",
+    "LOVEKIANA",
+    "MOONTUNA",
     "MSPBJZBLNTR2",
     "QPAS261QC8",
     "QUBP3NCYI3",
@@ -457,6 +492,7 @@
     "TIMEALBUM",
     "TOSENADINA",
     "V75GIFT",
+    "WITHKIANA",
     "ZBL0W0QI8T"
   ]
 }
