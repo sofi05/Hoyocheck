@@ -52,7 +52,9 @@
       "rewards": "Up to 120 primogems",
       "note": "Web event: collect \"Silhouettes of the Long Night\" from all seven nations. Ends 15 Dec 23:59 (UTC+8) = 15 Dec 12:59 your time. Needs Adventure Rank 1.",
       "link": "https://hoyo.link/Eks4cIaQR",
-      "wiki": ""
+      "wiki": "",
+      "picture": "pictures/gi-longnight.jpg",
+      "pictureFrom": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/12/04/c7eea72785f09736b3e59404d5fd440a_322457926439810174.jpg"
     },
     {
       "id": "gi-snowball",
