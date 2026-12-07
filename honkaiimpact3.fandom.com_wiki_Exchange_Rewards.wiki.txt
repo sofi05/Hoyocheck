@@ -1,0 +1,796 @@
+Your magnanimous admin, [[Ai-chan]], occasionally shares codes that Captains can redeem for free gifts! Simply tap your name in the upper-left corner of the Bridge, select Account on the right, then highlight the '''Exchange Rewards''' box to begin typing. Below is a list of all Ai-chan's gifts so far, but be quick if you want to redeem one, they don't last long!
+
+Please keep in mind that these codes are for '''Global only,''' covering NA and EU. For any other region, such as SEA, CN, JP, or KR, these codes will not work.
+
+==Active==
+<table-progress-tracking table-id="acticodes" header-label="Used?" unique-column-index="1">
+{| class="wikitable sortable"
+|+
+!Code||style="min-width: 100px;"|Date||Occasion||style="min-width: 250px;"|Rewards
+|-
+|'''L3SRL2HW5K'''||Nov 29, 26||[https://x.com/HonkaiImpact3rd/status/2126994582357348862 Susannah's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''ZBL0W0QI8T'''||Nov 11, 26||[https://x.com/HonkaiImpact3rd/status/2120471601544073472 Elysia's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''SPECIALTREATS'''||Oct 31, 26||[https://x.com/HonkaiImpact3rd/status/2116424936566727141 🍬 A Taste Etched in Memory 🍬]||{{Item|Crystals|rarity=5|size=70|quantity=150}}
+|-
+|'''FLAVOR1'''||Oct 22, 26||[https://x.com/HonkaiImpact3rd/status/2113487014691737953 🍬 A Taste Etched in Memory 🍬]||{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''FLAVOR2'''||Oct 22, 26||[https://x.com/HonkaiImpact3rd/status/2113487014691737953 🍬 A Taste Etched in Memory 🍬]||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''FLAVOR3'''||Oct 22, 26||[https://x.com/HonkaiImpact3rd/status/2113487014691737953 🍬 A Taste Etched in Memory 🍬]||{{Item|Coins|rarity=2|size=70|quantity=30,000}}
+|-
+|'''FLAVOR4'''||Oct 22, 26||[https://x.com/HonkaiImpact3rd/status/2113487014691737953 🍬 A Taste Etched in Memory 🍬]||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|}
+</table-progress-tracking>
+==Legacy==
+===2026===
+{| class="wikitable sortable"
+|+
+!Code||style="min-width: 100px;"|Date||Occasion||style="min-width: 250px;"|Rewards
+|-
+|'''QPAS261QC8'''||Oct 31, 26||[https://x.com/HonkaiImpact3rd/status/2116485335395824087 Eden's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''KS58QWGR8W'''||Oct 24, 26||[https://x.com/HonkaiImpact3rd/status/2113948619799699693 Ai-chan's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''LBWY2YI5V4'''||Oct 22, 26||Surprise Reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''NCU83WRBF2'''||Oct 18, 26||[https://x.com/HonkaiImpact3rd/status/2111774290169278510 Seele's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''GODENTROPY'''||Oct 16, 26||9.1 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''BV8FVTZX6K'''||Sep 23, 26||[https://x.com/HonkaiImpact3rd/status/2102714594691092649 Carloe's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''QUBP3NCYI3'''||Sep 8, 26||[https://x.com/HonkaiImpact3rd/status/2097278777843646622 Kira's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''ToSenadina'''||Aug 20, 26||[https://x.com/HonkaiImpact3rd/status/2090634997870862503 ⭐To Senadina⭐]||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''ZU1TNFWRX2'''||Aug 18, 26||[https://x.com/HonkaiImpact3rd/status/2089744131388060136 Bronya's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''W1GPB7DGNH'''||Jul 22, 26||[https://x.com/HonkaiImpact3rd/status/2079884159355342904 Sakura's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''G5MPONNQUT'''||Jul 11, 26||[https://x.com/HonkaiImpact3rd/status/2075897891336462498 Pardofelis's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''MYDELIVERY'''||Jun 25, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''CHIEFMEDIC'''||Jun 19, 26||8.9 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''Q9MPENXJ6N'''||Jun 18, 26||[https://x.com/HonkaiImpact3rd/status/2067819663120044467 Raven's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''TimeAlbum'''||Jun 16, 26||[https://x.com/HonkaiImpact3rd/status/2067094888458363364 🎞️Time Album🎞️ The Day I Met Her]||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''M1XT0FRZLC'''||Jun 11, 26||[https://x.com/HonkaiImpact3rd/status/2065026257570464044 Himeko's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''5T8NUPYUC2'''||May 25, 26||[https://x.com/HonkaiImpact3rd/status/2058865661418377353 Aponia's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''39MTMFMMSP'''||May 5, 26||[https://x.com/HonkaiImpact3rd/status/2051617907180724306 Vill-V's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''YOUYUNSGIFT'''||Apr 30, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''GT8PENFN5I'''||Apr 30, 26||[https://x.com/HonkaiImpact3rd/status/2049805965948600414 Mobius's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''79VNQP4WQV'''||Apr 30, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''1N6PU7W6FL'''||Apr 13, 26||[https://x.com/HonkaiImpact3rd/status/2043645372568883337 Mei's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''CheersCaptain'''||Apr 12, 26||[https://x.com/HonkaiImpact3rd/status/2043524577326710912 Valkyries' Get-Together]||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''6TZTQFARS7'''||Apr 3, 26||[https://x.com/HonkaiImpact3rd/status/2040021494554567011 Li Sushang's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''ASMALLGIFT'''||Mar 31, 26||[https://x.com/HonkaiImpact3rd/status/2039175923564421550 Surprise reward]||{{Item|Stamina Potion|rarity=4|size=70|quantity=2}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''WARMGIFT'''||Mar 5, 26||[https://x.com/HonkaiImpact3rd/status/2029768940654563810 Guest Journal at Mei's Kitchen]||{{Item|Crystals|rarity=5|size=70|quantity=120}}
+|-
+|'''5NPRU9H5RR'''||Mar 5, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''W5QR69CYYA '''||Mar 5, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''MFV92R1ONL'''||Mar 5, 26||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''WARMTEA'''||Mar 2, 26||[https://x.com/HonkaiImpact3rd/status/2028681773496865112 Guest Journal at Mei's Kitchen]||{{Item|Coins|rarity=2|size=70|quantity=30,000}}
+|-
+|'''WARMSOUP'''||Mar 2, 26||[https://x.com/HonkaiImpact3rd/status/2028681773496865112 Guest Journal at Mei's Kitchen]||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''WARMCAKE'''||Mar 2, 26||[https://x.com/HonkaiImpact3rd/status/2028681773496865112 Guest Journal at Mei's Kitchen]||{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''WARMSWEET'''||Mar 2, 26||[https://x.com/HonkaiImpact3rd/status/2028681773496865112 Guest Journal at Mei's Kitchen]||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''YSYP9NZ7MG'''||Mar 1, 26||[https://x.com/HonkaiImpact3rd/status/2028062694041874517 Rita's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''GUARDIAN'''||Feb 28, 26||[https://www.youtube.com/watch?v=yHQj2WqXrNk 8.7 Hyperion Lounge]||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''MEISTEW '''||Feb 24, 26||[https://www.hoyolab.com/article/43927063 Captain's Stew Showdown!]||{{Item|Advanced Skill Material|rarity=4|size=70|quantity=1}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''Y6KPU7CLQ0'''||Feb 9, 26||[https://x.com/HonkaiImpact3rd/status/2020814936910250056 Fu Hua's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''LadyRita'''||Jan 9, 26||[https://x.com/HonkaiImpact3rd/status/2009837606129791319 Surprise reward]||{{Item|Miss Espionage Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''RitaTime'''||Jan 7, 26||[https://x.com/HonkaiImpact3rd/status/2007663277707350421 Assemble the Ultimate Schicksal Cast!]||{{Item|Crystals|rarity=5|size=70|quantity=30}}
+|-
+|'''THEPERFECT'''||Jan 4, 26||[https://x.com/HonkaiImpact3rd/status/2008010567865291004 Surprise reward]||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}{{Item|Stamina Potion|rarity=4|size=70|quantity=2}}
+|-
+|'''K4NQWFORTP'''||Jan 1, 26||[https://x.com/HonkaiImpact3rd/status/2006681808746741792 Durandal's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|}
+===2025===
+{| class="wikitable sortable"
+|+
+!Code||style="min-width: 100px;"|Date||Occasion||style="min-width: 250px;"|Rewards
+|-
+|'''D7670PLBL2'''||Dec 31, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''ESPIONAGE'''||Dec 26, 25||8.6 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''RitaXmasMission'''||Dec 23, 25||[https://x.com/HonkaiImpact3rd/status/2003677011319902411 Surprise reward]||{{Item|Asterite|rarity=4|size=70|quantity=800}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''9MXFYTAP6M'''||Dec 21, 25||[https://www.hoyolab.com/article/42863681 Griseo's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''FWN7FPHCJQ'''||Dec 6, 25||[https://www.hoyolab.com/article/42665949 Kiana's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''2YVNEQ3XRF'''||Nov 29, 25||[https://www.hoyolab.com/article/42537746 Susannah's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''E1AFTTKX1Z'''||Nov 10, 25||[https://www.hoyolab.com/article/42282499 Elysia's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''KR9R89K622'''||Oct 30, 25||[https://www.hoyolab.com/article/42081295 Eden's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''HiElysia'''||Oct 29, 25||[https://x.com/HonkaiImpact3rd/status/1983730578378637791 Surprise reward]||{{Item|Hi♪ Love Elf♥ Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''ThanksCaptain'''||Oct 24, 25||[[♥Elysia's Pink Post!♥]]||{{Item|Crystals|rarity=5|size=70|quantity=111}}
+|-
+|'''AichanXElysia'''||Oct 24, 25||[https://x.com/HonkaiImpact3rd/status/1981578900900573545 Ai-chan x Miss Elf Collaboration]||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|AE Imaginon|rarity=4|size=70|quantity=1}}{{Item|Material Option Type A|rarity=4|size=70|quantity=1}}
+|-
+|'''6PGPIN58IL'''||Oct 24, 25||[https://www.hoyolab.com/article/41928247 Ai-chan's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''LOVEELF'''||Oct 23, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Hi♪ Love Elf♥ Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Asterite|rarity=4|size=70|quantity=2,888}}
+|-
+|'''KB5PZ7SHPG'''||Oct 23, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''KEXMVQQZLU'''||Oct 17, 25||[https://www.hoyolab.com/article/41817462 Seele's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''MESSENGER'''||Oct 17, 25||[https://www.youtube.com/watch?v=ypjDZ_2M3s0 8.5 Hyperion Lounge]||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''ELYSIAONLIVE'''||Oct 5, 25||[https://x.com/HonkaiImpact3rd/status/1975033268476039449 Surprise reward]||{{Item|Material Option Type A|rarity=4|size=70|quantity=1}}{{Item|AE Imaginon|rarity=4|size=70|quantity=1}}
+|-
+|'''AA07KPF5PM'''||Sep 23, 25||[https://www.hoyolab.com/article/41302115 Carole's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''M5H9TRIJ0D'''||Sep 8, 25||[https://www.hoyolab.com/article/40952501 Kira's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''CHILLSUMMER'''||Aug 29, 25||[https://www.hoyolab.com/article/40770922 Song of Water and Fire]||{{Item|Crystals|rarity=5|size=70|quantity=30}}
+|-
+|'''CCPLEU07'''||Aug 21, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''8XW7BPQALA'''||Aug 18, 25||[https://www.hoyolab.com/article/40598386 Bronya's Birthday Event]||{{Item|Asterite|rarity=4|size=70|quantity=300}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''EVILDRAGON'''||Aug 14, 25||8.4 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''PathofGrowth'''||Aug 11, 25||[https://x.com/HonkaiImpact3rd/status/1954850002909691938 Go! Path of Growth!]||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}{{Item|Asterite|rarity=4|size=70|quantity=300}}
+|-
+|'''HeliaReborn'''||Jul 5, 25||[https://x.com/HonkaiImpact3rd/status/1941346296708714660 Surprise reward]||{{Item|Planar Armament: Warped Spacetime Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''THIRTEEN'''||Jul 3, 25||[https://x.com/HonkaiImpact3rd/status/1940983955617980558 Summer Redemption Code]||{{Item|Material Option Type A|rarity=4|size=70|quantity=1}}{{Item|AE Imaginon|rarity=4|size=70|quantity=1}}
+|-
+|'''HappySchoolFest'''||Jun 27, 25||[https://www.hoyolab.com/article/39667723 Let's Go! Fiesta Tour!]||{{Item|Crystals|rarity=5|size=70|quantity=30}}
+|-
+|'''CCQWPO01'''||Jun 26, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=8}}{{Item|Phase Shifter|rarity=4|size=70|quantity=1}}
+|-
+|'''HARDWORKER'''||May 19, 25||8.3 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''ChowandChew'''||Apr 25, 25||[https://x.com/HonkaiImpact3rd/status/1915616786495516736 Sushang in Shenzhou Live Streaming Now!]||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}{{Item|Material Option Type A|rarity=4|size=70|quantity=1}}
+|-
+|'''CCQKLP02'''||Apr 24, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}
+|-
+|'''MASTERCHEF'''||Apr 17, 25||8.2 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''HonkaiRemake'''||Apr 1, 25||[https://www.youtube.com/watch?v=VA8G5InQZn0 Honkai Impact 3rd Remake Trailer]||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''MemoriesWithU'''||Feb 23, 25||[https://x.com/HonkaiImpact3rd/status/1893861301429883124 Music with Her]||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''DBPAFAFTME3X'''||Feb 22, 25||Surprise reward||{{Item|HOHO Vacation Tickets|rarity=4|size=70|quantity=4}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''BADUMISLAND'''||Feb 21, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|Ba-Dum! Fiery Wishing Star Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''LOVEKIANA'''||Feb 21, 25||[https://x.com/HonkaiImpact3rd/status/1892895941361094838 Bingo! It's Kiana!]||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''MOONTUNA'''||Feb 20, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}{{Item|Heart of the Night Outfit Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Haunted Dusk Outfit Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}
+|-
+|'''C0JP1706GH'''||Feb 20, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}{{Item|Ba-Dum! Fiery Wishing Star Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''KIANA2025'''||Feb 20, 25||Surprise reward||{{Item|Twin Lucky Stars|rarity=3|size=70|quantity=1}}
+|-
+|'''HAPPINESS'''||Feb 15, 25||8.1 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}{{Item|Asterite|rarity=4|size=70|quantity=888}}{{Item|Kiana's Magical Gift|rarity=4|size=70|quantity=8}}
+|-
+|'''WITHKIANA'''||Jan 7, 25||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''LITTLEKNIGHT'''||Jan 2, 25||8.0 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''HI3NEWYEAR'''||Jan 1, 25||[[Valkyries' New Year Gifts]]||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|}
+
+===2024===
+{| class="wikitable sortable"
+|+
+!Code||style="min-width: 100px;"|Date||Occasion||style="min-width: 250px;"|Rewards
+|-
+|'''SONGQUESGIFT'''||Dec 27, 24||[[Valkyries' New Year Gifts]]||{{Item|Advanced Skill Material|rarity=4|size=70|quantity=1}}
+|-
+|'''DURANDALGIFT'''||Dec 27, 24||[[Valkyries' New Year Gifts]]||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''SPARKLEGIFT'''||Dec 27, 24||[[Valkyries' New Year Gifts]]||{{Item|Special Outfit Coupon|rarity=4|size=70|quantity=1}}
+|-
+|'''KIANAGIFT'''||Dec 27, 24||[[Valkyries' New Year Gifts]]||{{Item|Asterite|rarity=4|size=70|quantity=300}}
+|-
+|'''LAQPV7KM9F'''||Dec 1, 24||[https://x.com/HonkaiImpact3rd/status/1862708131153015165 Honkai Impact 3rd Twitch Live Stream Incentives], shared by [https://www.reddit.com/r/houkai3rd/comments/1h448tj/free_crystal_redemption_code_for_all_servers/ Twitch streamer Edyssey]||{{Item|Crystals|rarity=5|size=70|quantity=50}}{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Advanced Skill Material|rarity=4|size=70|quantity=1}}
+|-
+|'''30KP7NTGCM'''v 30, 24||[https://x.com/HonkaiImpact3rd/status/1862708131153015165 Honkai Impact 3rd Twitch Live Stream Incentives]||{{Item|Crystals|rarity=5|size=70|quantity=50}}{{Item|Asterite|rarity=4|size=70|quantity=500}}{{Item|Advanced Skill Material|rarity=4|size=70|quantity=1}}
+|-
+|'''HonkaixHonkai'''v 28, 24||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''SparkleImpact3rd'''v 28, 24||Surprise reward||{{Item|Thousand-Faced Maestro: Cameo! Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''VISITOR'''v 21, 24||7.9 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''8AV7CPH0SA'''||Oct 28, 24||[https://x.com/HonkaiImpact3rd/status/1850839938386018698 Castle Encounters, Trick or Treat?]||{{Item|Asterite|rarity=4|size=70|quantity=500}}
+|-
+|'''COETTFFR36'''||Oct 28, 24||[https://x.com/HonkaiImpact3rd/status/1850839938386018698 Castle Encounters, Trick or Treat?]||{{Item|Soda|rarity=3|size=70|quantity=3}}
+|-
+|'''MSPBJZBLNTR2'''||Oct 23, 24||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''VitaVSLeylah'''||Oct 22, 24||Surprise reward||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''BADWOMEN'''||Oct 10, 24||7.8 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''TERIRIRETURN'''||Aug 30, 24||7.7 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''SHADOWSHOW'''||Jul 26, 24||Surprise reward||{{Item|Jovial Deception: Shadowdimmer Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}
+|-
+|'''V75GIFT'''||Jul 19, 24||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Lone Destruction: Shadowchaser Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''LITTLEQUE'''||Jul 18, 24||7.6 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''HONKAI24'''||Jun 6, 24||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Deepspace Anchor: First Light Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''LOLLIPOP'''||May 31, 24||7.5 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''2B6TFBU5CUYB'''||May 11, 24||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''BANQUETROSE'''||Apr 26, 24||Surprise reward||{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|Mad Pleasure: Shadowbringer Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''PLEASURE'''||Apr 19, 24||7.4 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=350}}
+|-
+|'''SSNTEX9W8UJB'''||Mar 29, 24||Part 2 Retweet Event #2||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''WB6AWERE8VZP'''||Mar 8, 24||Part 2 Retweet Event #1||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''PART2GIFT'''||Mar 7, 24||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Deepspace Anchor: First Light Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}|| Yes
+|-
+|'''TRIP2MARS'''||Mar 7, 24||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|Deepspace Anchor: First Light Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''HEADTOMARS229'''||Feb 24, 24||Part 2 Special Program||{{Item|Crystals|rarity=5|size=70|quantity=150}}
+|-
+|'''MARSWISHES'''||Feb 24, 24||Part 2 Special Program||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''MARSBONUS'''||Feb 24, 24||Part 2 Special Program||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''VER72GIFT'''||Jan 23, 24||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''KFPHOENIX'''||Jan 21, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''FENGHUANG'''||Jan 12, 24 ||7.2 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''VER71GIFT'''||Jan 9, 24||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|}
+
+===2023===
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date||Occasion|| style="min-width: 250px;" |Rewards|| Expired?
+|-
+|'''HONKAI23'''||Dec 9, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Herrscher of Human: Ego Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''YATTASENTI'''||Dec 9, 23||Surprise reward ||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''STARBOUND'''||Dec 1, 23||7.1 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''LUNA888'''||Oct 26, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''REDMOON'''||Oct 26, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''CRIMSONLOVE'''||Oct 20, 23||7.0 Hyperion Lounge ||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''MAGICALGIRL'''||Sep 08, 23||6.9 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''VERSEELE'''||Aug 03, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''REBIRTH'''||Aug 03, 23||Surprise reward ||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''KIARECTNOONH'''||Jul 29, 23||Forest Capriccio Online Concert||{{Item|Crystals|rarity=5|size=70|quantity=60}}
+|-
+|'''RHYTHMOFLIFE'''||Jul 28, 23||6.8 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''KIRANOW'''||Jun 30, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''SHIGURE'''||Jun 30, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''STARDANCE'''||Jun 23, 23||6.7 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''ASHKJHDU'''||May 18, 23||Surprise reward ||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''AIDE0017'''||May 18, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''LASTSNOW'''||May 11, 23||6.6 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''NEWCHAP'''||Apr 06, 23||Surprise reward ||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''SUSANNAH'''||Apr 06, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''NABOBESS'''||Mar 31, 23||6.5 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''WA7SXW3PJQGK'''||Mar 26, 23||5th Anniversary Reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''PAPAFFJN29Y7'''||Mar 26, 23||5th Anniversary Reward||{{Item|Crystals|rarity=5|size=70|quantity=60}} 
+|-
+|'''5SPTFE372QHX'''||Mar 20, 23||Luna Garden Party 3rd Stop: Chat Lobby||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''7BNTWWJPJRGT'''||Mar 09, 23||Luna Garden Party 2nd Stop: Graffiti Corner||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''VAPTEF37K9XP'''||Mar 03, 23||Anniversary surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''ICHLIEBEDICH'''||Mar 01, 23||Anniversary surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''VERKIANA'''||Feb 18, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''MKFINAL'''||Feb 16, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''HAPPYHONKAIANNI'''|| Feb 10, 23 ||Anniversary surprise reward||{{Item|Asterite|rarity=4|size=70|quantity=5000}}{{Item|Booster|rarity=4|size=70|quantity=3}}
+|-
+|'''MEONHONKAIANNI'''||Feb 10, 23||Anniversary surprise reward||{{Item|Asterite|rarity=4|size=70|quantity=3000}}{{Item|Stamina Potion|rarity=4|size=70|quantity=3}}
+|-
+|'''MEONHONKAIANNI2'''||Feb 10, 23||Anniversary surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=160}}
+|-
+|'''TOTHEFUTURE'''||Feb 10, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''BRONYA321'''||Jan 12, 23||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''TRUTH63'''||Jan 12, 23||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''TRUTH'''||Jan 5, 23||6.3 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}|| Yes
+|-
+|'''2TNBFZQZ59SB'''||Jan 1, 23 ||Happy New Year!||{{Item|Crystals|rarity=5|size=70|quantity=120}}
+|}
+
+===2022===
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date||Occasion|| style="min-width: 250px;" | Rewards 
+|-
+|'''AICHAN010'''||Dec 9, 22||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Miss Pink♪ Outfit Trial Card (3-day)|rarity=4|size=70|quantity=1}}
+|-
+|'''HYPRN62AI'''||Dec 8, 22||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''SUPERAI'''||Dec 2, 22||6.2 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''JHSGFDSVV'''v 28, 22||Surprise reward ||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''NIGHTWALKERS'''v 9, 22||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''MIDNIGHTCARNIVAL'''|| Nov 6, 22||Surprise reward||{{Item|Booster|rarity=4|size=70|quantity=2}}
+|-
+|'''LISUSHANG'''||Oct 27, 22||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''TAIXUAN'''||Oct 21, 22||6.1 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''60AHDASFBLAFL'''||Sep 16, 22||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''ARROWOFNOVAE'''||Sep 15, 22||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''TRUELOVE'''||Sep 9, 22||6.0 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''DREAMYEUPHONY'''||Aug 27, 22||Dreamy Euphony Concert||{{Item|Coins|rarity=2|size=70|quantity=68888}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''JKABCNFNL59LK'''||Aug 21, 22||Surprise reward||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''REACHFORZENITH'''||Aug 4, 22||5.9 Hyperion Lounge||{{Item|Crystals|rarity=5|size=70|quantity=200}}
+|-
+|'''SUMMERWIZVALKS'''||Aug 2, 22||TikTok follower benefits||{{Item|Crystals|rarity=5|size=70|quantity=100}}
+|-
+|'''JKSSDNFNL58LK'''||July 02, 22||YouTube Ad||{{Item|Crystals|rarity=5|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''PAINTTHEWORLD'''||June 23, 22||5.8 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''QB6BY964E34B'''||June 21, 22||Twitch Follower Benefits||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''CTNTH8T52RXJ'''||May 21, 22||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''APONIAV57'''||May 21, 22||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''QSNSYQNLEKG7'''||May 14, 22||5.7 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''UTPAHQPLWK2B'''||May 14, 22||5.7 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GOLDENAGE'''||May 12, 22||5.7 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''CTNTH8T52XR3'''||Apr 06, 22||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''CUTECAT'''||Apr 02, 22||5.6 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''PARDOFELIS1'''||Apr 02, 22||5.6 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''CAN'''||Apr 01, 22||5.6 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''GALACTICVOYAGE'''||Mar 24, 22||4th-Anniversary Galactic Voyage||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''FANDOMCARNIVAL'''||Mar 23, 22||TikTok Reward #2||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''STARGATERUNNER2022'''||Mar 22, 22||Speedrun Event||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''HI3SPRING'''||Mar 22, 22||[Spring Clues] Puzzle Event||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''LOVESTAN'''||Mar 22, 22||[Spring Clues] Puzzle Event||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''HOLYBLADE'''||Feb 27, 22||Surprise reward||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Battlesuit Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''HONKAIONTIKTOK'''||Feb 26, 22||TikTok Reward #1||{{Item|Crystals|rarity=4|size=70|quantity=50}}
+|-
+|'''CBNSH9BMJW33'''||Feb 26, 22||Surprise reward ||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''YTPTHQAL3WLB'''||Feb 24, 22||[[Anniversary Love Wall]]|| {{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''ARAHATO2022'''||Feb 24, 22||Arahato α Surprise Bundle||{{Item|Crystals|rarity=4|size=70|quantity=20}}{{Item|Limited Arahato α Disk|rarity=4|size=70|quantity=150}}
+|-
+|'''8ANSY9BLJXL3'''||Feb 20, 22||5.5 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''NTNSH9S5KXMX'''||Feb 20, 22||5.5 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''PTNAHRBLKWKP'''||Feb 18, 22||[[Anniversary Love Wall]]||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''TIANYUAN'''||Feb 18, 22||5.5 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''HONKAISPRING'''||Feb 17, 22||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''LYLESDGS '''||Jan 24, 22||St. Freya Quiz Rewards||{{Item|Crystals|rarity=4|size=70|quantity=50}}
+|-
+|'''TIMIDOICICLE'''||Jan 23, 22||St. Freya Quiz Rewards||{{Item|Stamina Potion|rarity=3|size=70|quantity=2}}{{Item|Asterite|rarity=3|size=70|quantity=2888}}
+|-
+|'''BRONYA0019BC'''||Jan 22, 22 ||St. Freya Quiz Rewards ||{{Item|Crystals|rarity=4|size=70|quantity=50}}|| Yes
+|-
+|'''BRONYA123'''||Jan 16, 22|| 5.4 Promo||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Herrscher of Flamescion Trial Card (3 Days)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''TT6SH8A5JWXF'''||Jan 15, 22||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''APHO2'''||Jan 08, 22||5.4 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''SILVERWING1'''||Jan 08, 22||5.4 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''BRONYANEX'''||Jan 06, 22||5.4 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|}
+
+===2021===
+
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date||Occasion|| style="min-width: 250px;" |Rewards
+|-
+|'''GT7SGQSL3ECX'''||Dec 05, 21||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}|| Yes
+|-
+|'''SWEETGIRL'''||Dec 02, 21||5.3 Promo||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Herrscher of Flamescion Trial Card (3 Days)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''9B7AG9TM3FCK'''v 27, 21||5.3 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''BA7AH9A43WD7'''v 27, 21||5.3 Special Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''PB6BY9BLKXCB'''v 25, 21||5.3 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}|| Yes
+|-
+|'''OUROBOROS'''||Oct 21, 21||5.2 Promo||{{Item|Coins|rarity=2|size=70|quantity=9999}}{{Item|Herrscher of Flamescion Trial Card (3 Days)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}
+|-
+|'''MT6TGQB4JFTT'''||Oct 16, 21||5.2 Livestream #2||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ST7SG8ALJG87'''||Oct 16, 21||5.2 Livestream #1||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''QB6SHRSLJZQ3'''||Oct 14, 21||5.2 Hyperion Lounge||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''EAPTY8TL2ZRB'''||Sep 18, 21||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''MISSPINKELF'''||Sep 17, 21||5.1 Promo||{{Item|Herrscher of Flamescion Trial Card (3 Days)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Coins|rarity=2|size=70|quantity=9999}}
+|-
+|'''ELYSIA02'''||Sep 10, 21||5.1 Livestream #2 ||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''MOTHS10'''||Sep 10, 21||5.1 Livestream #1||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''RTPAZ8A4KZ7F'''||Sep 10, 21||Hyperion Lounge Video||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''EAPAG8TLKG2T'''||Aug 18, 21||Bronya's birthday||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Asterite|rarity=4|size=70|quantity=2888}}{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''OOHSUMMER'''||Aug 12, 21||5.0 Promo||{{Item|Herrscher of Flamescion Trial Card (3 Days)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Mithril|rarity=3|size=70|quantity=9999}}
+|-
+|'''7APTHQT52HLP'''||Aug 7, 21||5.0 Livestream (Selephim #2)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''BB7SY8T52Y5K'''||Aug 7, 21||5.0 Livestream (Selephim #1) ||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUUYGC4WRF'''||Aug 5, 21||5.0 Livestream||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''XAPAGQSMKHJ7'''||Jul 30, 21||HoYoLAB 50000||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=500}}
+|-
+|'''GVYEGG5NPX'''||Jul 11, 21||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ICHLIEBEIDCH'''||Jul 10, 21||4.9 Promo||{{Item|SSS Trial Card Option|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Mithril|rarity=3|size=70|quantity=9999}}
+|-
+|'''2B7TZ8TMJZGF'''||Jul 9, 21||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=30}}
+|-
+|'''BSPBHRS5KY33'''||Jul 3, 21||4.9 Livestream #2 (Selephim)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WSNSZRA4JZ3F'''||Jul 3, 21||4.9 Livestream (Selephim)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''TB6BZQT43YZT'''||Jun 29, 21||4.9 Livestream||{{Item|Crystals|rarity=4|size=70|quantity=200}}
+|-
+|'''SEELECUTE'''||Jun 02, 21||Seele Gift||{{Item|Herrscher of the Void Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Mithril|rarity=3|size=70|quantity=9999}}
+|-
+|'''GMUGGG2X7X'''||May 22, 21||4.8 livestream #1||{{Item|Crystals|rarity=4|size=70|quantity=150}}
+|-
+|'''WUUEHCKWMX'''||Apr 23, 21||Sheshounet's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GMUGHCLS5X'''||Apr 18, 21||4.7 livestream #2||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ELUY8G2T9P'''||Apr 18, 21||4.7 livestream #1||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVUGGCJX9X'''||Apr 13, 21||Mei's Birthday Quiz||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVYGGGLT37'''||Mar 28,21|| Theresa's Birthday Surprise||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|TeRiRi's Treasure Map|rarity=4|size=70|quantity=1}}
+|-
+|'''GUYW9CKPP7'''||Mar 22, 21||3rd Anniversary Video ||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''EVUEGCKP7F'''||Mar 14, 21||Anniversary Rave||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''GLUYHCMP3P'''||Mar 7, 21||Shenzhou Showdown||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''GUUE8C5T5F'''||Mar 5, 21||God of High School Ad ||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WLUGHCMSMF'''||Mar 2, 21||Honkai Lucky Trip #3||{{Item|Crystals|rarity=4|size=70|quantity=140}}
+|-
+|'''GMUWGCKTM7'''||Feb 26, 21||Honkai Lucky Trip #2||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''YLYEGC5N97'''||Mar 1, 21||Red queens gift||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GUUE8C5T5F'''||Feb 28, 21||ShaunTrack Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUYW9G5SPF'''||Feb 27, 21||4.6 livestream #2||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLUGHG3SP7'''||Feb 27, 21||4.6 livestream #1||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GUYY8C5S5P'''||Feb 26, 21||Lounge of Hyperion Youtube Video||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''GMUWGCKTM7'''||Feb 26, 21||Honkai Lucky Trip #1||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''YUYE8C3K3P'''||Feb 19, 21||Spring Festival Community Commenting Event
+|{{Item|Crystals|rarity=4|size=70|quantity=300}}
+|-
+|'''EUYYGCMJ7F'''||Feb 10, 21||Feathers of Memories FB Event||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUUG9AUNP7'''||Feb 7, 21||Operation Paint Twitter Part 2||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EVYYHACPMF'''||Feb 6, 21||Operation Paint Twitter||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLUGHAAWKX'''||Jan 30, 21||Asuka Gift||{{Item|Battlesuit Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Mithril|rarity=3|size=70|quantity=9999}}
+|-
+|'''WLYW9ASN7F'''||Jan 24, 21||Legendary Speed FB Event||{{Item|Crystals|rarity=4|size=70|quantity=50}}
+|-
+|'''GLYW8EUXMP'''||Jan 24, 21||Legendary Speed FB Event||{{Item|Crystals|rarity=4|size=70|quantity=50}}
+|-
+|'''GLYGHASP7P'''||Jan 24, 21||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YUYG8EUTPF'''||Jan 16, 21||4.5 livestream ||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EVUGGACW5P'''||Jan 16, 21||4.5 livestream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YUYW8AUW5X'''|| Jan 15, 21||v4.5 [Blazing Hope] Update Preview||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''EUYWGEUT7P'''||Jan 1, 21||New Year Gift||{{Item|Herrscher of the Void Trial Card (3-Day)|rarity=4|size=70|quantity=1}}{{Item|Starless Rift|rarity=3|size=70|quantity=1}}{{Item|Mithril|rarity=3|size=70|quantity=9999}}
+|-
+|'''ELYW9AATRX'''||Jan 1, 21||A token of gratitude for a birthday wish||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|}
+
+===2020===
+
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date ||Occasion|| style="min-width: 250px;" |Rewards
+|-
+|'''ELUG8AAS7X'''||Dec 24, 20||Christmas gift||{{Item|Asterite|rarity=4|size=70|quantity=2000}}
+|-
+|'''WVYYGABPMX'''||Dec 19, 20||Surprise reward||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GMYG9ASJ57'''||Dec 12, 20||Official Beta v4.4 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GLYWHEAT5F'''||Dec 12, 20||Official Beta v4.4 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WMUGHEVNP7'''||Dec 9, 20||v4.4 [Aurelia Invicta] Version Preview ||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''WLYW8ATPKX'''||Dec 7, 20||Kiana's Return Gift||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GMUEGEVWMP'''v 26, 20||Thanksgiving Twitter Event||{{Item|Thanksgiving Turkey|rarity=4|size=70|quantity=1}}{{Item|Black Friday Pack|rarity=4|size=70|quantity=5}}{{Item|Black Friday Coupon Bundle|rarity=4|size=70|quantity=1}}
+|-
+|'''GMUGGEVP37'''||Oct 31, 20||Voice Makers Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YUUY8AVW7F'''||Oct 31, 20||Returnee Reward||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|S-rank Trial Card Option|rarity=4|size=70|quantity=1}}
+|-
+|'''GUYXDWUX5X'''||Oct 30, 20||Ai-chan's Surprise||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLUE8ABW5X'''||Oct 24, 20||Official Beta v4.3 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GMYYGAVN57'''||Oct 24, 20||Official Beta v4.3 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ELYW8ABTPX'''||Oct 23, 20||v4.3 [Rhythms of Neon] Version Preview||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''WVYG9ETKPP'''||Oct 18, 20||Seele's Birthday Gift||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GUYF4WUJPX'''||Oct 3, 20||Hyperion Highlights Sharing Event (Day 6)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GLYH4SUJP7'''||Oct 2, 20||Hyperion Highlights Sharing Event (Day 5)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YMYFCWUJRX'''||Oct 1, 20||Hyperion Highlights Sharing Event (Day 4)||{{Item|Mooncake Giftbox|rarity=4|size=70|quantity=1}}
+|-
+|'''YLUX5WAKR7'''||Sep 30, 20||Hyperion Highlights Sharing Event (Day 3)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVUZ4SSK7F'''||Sep 29, 20||Hyperion Highlights Sharing Event (Day 2)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GVUH4WUS37'''||Sep 28, 20||Hyperion Highlights Sharing Event (Day 1)||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GVUYGATTM7'''||Sep 20, 20|| Jimmy Zhang's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''WVYY9ADJ7H'''||Sep 12, 20||Official Beta v4.2 Stream||{{Item|Asterite|rarity=4|size=70|quantity=1000}} 
+|-
+|'''WVYYGETS7R'''||Sep 12, 20||Official Beta v4.2 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=500}}
+|-
+|'''GLYHDWAJ97'''||Aug 18, 20||Bronya's Birthday Facebook Event||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WVYZCSCT9F'''||Aug 18, 20||Bronya's Birthday Facebook Event||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''YLYZ4SBXPF'''||Aug 9, 20||Official Beta v4.1 Stream||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ELUX4WTX3G'''|| Aug 8, 20||Rainych Ran's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''WMUFDSVPMF'''||Aug 6, 20||Success of HoT worldwide||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Herrscher of Thunder Trial Card (3-Day)|rarity=4|size=70|quantity=1}}
+|-
+|'''GVUZ5WDP7X'''||Aug 6, 20||The Anime Man's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''GUYHDWTPP7'''||Aug 6, 20||Herrscher Personality Test||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUUF4WBX37'''||Aug 1, 20||v4.1 "Leaks" by Ai-chan||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''GLUF4SVSPF'''||July 23, 20||Summer Outfits Supply card||{{Item|Paradise Pass|rarity=4|size=70|quantity=3}}
+|-
+|'''YUYX5STJR7'''||July 22, 20||Yae Sakura's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUYX5SVJ3F'''||July 17, 20||Cooking with Valkyries S2 premiere||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''GMYHDSVS9P'''||June 24, 20||Official Beta v4.0 Stream||{{Item|Crystals|rarity=4|size=70|quantity=30}}
+|-
+|'''EMYZ5S2WKF'''||June 24, 20||Official Beta v4.0 Stream||{{Item|Crystals|rarity=4|size=70|quantity=30}}
+|-
+|'''ELYF4W4WPP'''||June 11, 20||Dancing with Himeko FB Event||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GVYZ5S4PRF'''||May 25, 20||RDCworld1's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''EUYZ4S4P3F'''||May 23, 20||TheLazyPeon's Sponsorship (YouTube)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''WLUH4W2X77'''||Apr 20, 20||Gigguk's Sponsorship (Twitter)||{{Item|Crystals|rarity=4|size=70|quantity=60}}{{Item|Asterite|rarity=4|size=70|quantity=200}}
+|-
+|'''WVYZDSJTKY'''||Apr 13, 20||Mei's Birthday||{{Item|Coins|rarity=2|size=70|quantity=100000}}
+|-
+|'''EVYX4SLP5X'''||Apr 13, 20||Mei's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVYFDS2N98'''||Apr 13, 20||Mei's Birthday||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''GMYZCW4JP8'''||Apr 11, 20||Easter Riddle||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WLYHCW4SMP'''||Mar 31, 20||2nd Anniversary Social Media||{{Item|Crystals|rarity=4|size=70|quantity=100}}{{Item|Coins|rarity=2|size=70|quantity=100000}}
+|-
+|'''WVYXDW2K3F'''||Mar 30, 20 ||2nd Anniversary Social Media||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''YMUZCS2K7P'''||Mar 29, 20||2nd Anniversary ||{{Item|Crystals|rarity=4|size=70|quantity=50}}
+|-
+|'''WVYFCS4K5X'''||Mar 28, 20||Theresa's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EMUH4W3NRP'''||Feb 17, 20||3.7 Version Ai-chan's Quiz (Social Networks)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''EMYFDW3P7Y'''||Feb 09, 20||Fu Hua's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|}
+
+===2019===
+
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date ||Occasion|| style="min-width: 250px;" |Rewards
+|-
+|'''EUUH4WKW3P'''||Dec 06, 19||Kiana's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''HMUECECT58'''v 28, 19||Thanksgiving FB Event||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVUHDW3P9X'''v 18, 19||???||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YQENGWVTPX'''v 18, 19||Ai-chan's Quiz (Seele)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''YLGQ8Y2N37'''||Aug 26, 19||Ai-chan's Quiz (HoR)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''GUWNGGUKMX'''||July 22, 19||Yae Sakura's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''EMS89GDN3X'''||July 6, 19||AX/Japan Expo||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''YMSNGGBX5X'''||July 5, 19||AX/Japan Expo||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''WLS8HGCW5P'''||July 1, 19||Ai-chan's Quiz (Cooking)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''ELWQHCVWM7'''||May 27, 19||Ai-chan's Quiz (Twins)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''GUWQ8GBN5P'''||May 6, 19||Ai-chan's Quiz (Bronya)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''YVS8HCBSKX'''||Apr 28, 19||Q&A 3.0 Update||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WVS68GTJKP'''||Apr 25, 19||Ai-chan's Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''EMS68GDJMX'''||Apr 19, 19||Deep Enigma Patch Preview ||{{Item|Crystals|rarity=4|size=70|quantity=100}}
+|-
+|'''GVW8HGTKMP'''||Apr 15, 19||Ai-chan Quiz (Rita)||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''WMS68CBT37'''||Mar 28, 19||30k Discord subscribers||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EUS8GC2K9Y'''||Mar 10, 19||Ai-Chan's Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''EUWQ8GLWMX'''||Feb 20, 19||Anniversary Script Example 4||{{Item|Coins|rarity=2|size=70|quantity=15000}}
+|-
+|'''YLWN9G2XRP'''||Feb 18, 19||Anniversary Script Example 3||{{Item|Stamina Potion|rarity=4|size=70|quantity=1}}
+|-
+|'''EMSQ8C2N3X'''||Feb 17, 19||Anniversary Script Example 2||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLSN8CLW37'''||Feb 14, 19||Anniversary Script Example||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''WMW8GGDT57'''||Feb 11, 19||FB Sticker Request||{{Item|Crystals|rarity=4|size=70|quantity=120}}
+|-
+|'''GLWNHCJPPP'''||Feb 10, 19||Fu Hua's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''ELWQ9CJP9X'''||Jan 27, 19||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}|| Yes
+|-
+|'''WMW69CLW9P'''|| Jan 20, 19||Mysterious Facebook Code||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|}
+
+===2018===
+
+{| class="wikitable sortable"
+|+
+!Code|| style="min-width: 100px;" |Date||Occasion|| style="min-width: 250px;" |Rewards
+|-
+|'''WLSN9G2SM7'''||Dec 23, 18||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''WMWQ8CLT37'''||Dec 7, 18||Kiana's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''EUSQ9G2J9X'''v 26, 18||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}|| Yes
+|-
+|'''WMSR5SSS77'''||Oct 31, 18||25k Discord subscribers||{{Item|Crystals|rarity=4|size=70|quantity=100}}{{Item|Coins|rarity=2|size=70|quantity=100000}}
+|-
+|'''GMWPDSUK9F'''||Oct 25, 18||Ai-chan's Birthday present||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLW95SCK5P'''||Sept 23, 18||Compensation for Ai-chan Quiz from Sept 23||{{Item|Crystals|rarity=4|size=70|quantity=30}}{{Item|Coins|rarity=2|size=70|quantity=30000}}
+|-
+|'''EUW7CSDWKF'''||Sept 23, 18||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVS95WVPKP'''||Sept 5, 18||Homecoming Fair Opening||{{Item|Crystals|rarity=4|size=70|quantity=60}} 
+|- 
+|'''YLWRCSDNR7'''||Sept 2, 18||SacAnime Convention||{{Item|Crystals|rarity=4|size=70|quantity=100}}{{Item|Coins|rarity=2|size=70|quantity=50000}}|| Yes
+|-
+|'''YMWRCWVX7X'''||Sept 2, 18||SacAnime Convention||{{Item|Crystals|rarity=4|size=70|quantity=100}}{{Item|Coins|rarity=2|size=70|quantity=50000}}
+|-
+|'''YMWP4SBNRX'''||Sept 2, 18||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|-
+|'''WLSRDSDP77'''||Aug 17, 18||Bronya's Birthday||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''GVS94WDX5F'''||Aug 15, 18||Shamash Videos||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YLSRDWBP57'''||July 27, 18||Ai-Chan Quiz||{{Item|Crystals|rarity=4|size=70|quantity=80}}
+|- 
+|'''EVS7DS3S9F'''||July 22, 18||Celebration Crystals||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''EMWPCWKJ5P'''||June 27, 18 ||Secret Facebook Code||{{Item|Crystals|rarity=4|size=70|quantity=60}}
+|-
+|'''YVSYHGCWPP'''||May 18, 18||Crunchyroll||{{Item|Coins|rarity=2|size=70|quantity=20000}}{{Item|Reinforced 50% Captain EXP Chip|rarity=3|size=70|quantity=2}}
+|}
+
+[[Category:Honkai Impact 3 Wiki]]
