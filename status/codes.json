@@ -279,16 +279,6 @@
       "seen": "2026-12-07T10:21:14Z"
     },
     {
-      "code": "DBPAFAFTME3X",
-      "rewards": "four HOHO vacation tickets and one stamina potion",
-      "seen": "2026-12-07T10:21:14Z"
-    },
-    {
-      "code": "KIANA2025",
-      "rewards": "one twin lucky stars",
-      "seen": "2026-12-07T10:21:14Z"
-    },
-    {
       "code": "L3SRL2HW5K",
       "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
       "seen": "2026-12-07T10:20:03Z"
@@ -337,6 +327,18 @@
       "code": "5T8NUPYUC2",
       "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
       "seen": "2026-12-07T10:20:03Z"
+    },
+    {
+      "code": "DBPAFAFTME3X",
+      "rewards": "four HOHO vacation tickets and one stamina potion",
+      "seen": "2026-12-07T10:21:14Z",
+      "old": true
+    },
+    {
+      "code": "KIANA2025",
+      "rewards": "one twin lucky stars",
+      "seen": "2026-12-07T10:21:14Z",
+      "old": true
     },
     {
       "code": "2B6TFBU5CUYB",
@@ -424,5 +426,37 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-07T10:21:14Z"
+  "updated": "2026-12-07T10:21:14Z",
+  "hi3Seen": [
+    "2B6TFBU5CUYB",
+    "30KP7NTGCM",
+    "5T8NUPYUC2",
+    "8AV7CPH0SA",
+    "BANQUETROSE",
+    "BV8FVTZX6K",
+    "COETTFFR36",
+    "DBPAFAFTME3X",
+    "FLAVOR1",
+    "FLAVOR2",
+    "FLAVOR3",
+    "FLAVOR4",
+    "HI3NEWYEAR",
+    "HONKAI23",
+    "HONKAI24",
+    "KIANA2025",
+    "KIANAGIFT",
+    "KS58QWGR8W",
+    "L3SRL2HW5K",
+    "MSPBJZBLNTR2",
+    "QPAS261QC8",
+    "QUBP3NCYI3",
+    "SHADOWSHOW",
+    "SONGQUESGIFT",
+    "SPARKLEGIFT",
+    "SPECIALTREATS",
+    "TIMEALBUM",
+    "TOSENADINA",
+    "V75GIFT",
+    "ZBL0W0QI8T"
+  ]
 }

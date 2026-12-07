@@ -341,7 +341,7 @@ def codes():
 
     # HI3 has no web redeem: just list new codes for the app (wiki + Pocket Gamer + the shared list)
     hi3 = merge_codes(hi3_sources(), fetch_codes("honkai3rd") or [])
-    seen = {x["code"].upper() for x in state.get("hi3", [])}
+    seen = {x["code"].upper() for x in state.get("hi3", [])} | {c.upper() for c in state.get("hi3Seen", [])}
     first = not state.get("hi3")  # the very first list is old codes, not new ones
     hi3_new = [dict({"code": c["code"], "rewards": c["rewards"], "seen": now()}, **({"old": True} if first else {}))
                for c in (hi3 or []) if c["code"].upper() not in seen]
@@ -349,7 +349,8 @@ def codes():
     keep = [x for x in state.get("codes", []) if not (x.get("result") == "waiting" and any(
         n["game"] == x["game"] and n["code"].upper() == x["code"].upper() for n in new_list))]
     state["codes"] = (new_list + keep)[:80]
-    state["hi3"] = (hi3_new + state.get("hi3", []))[:30]
+    state["hi3"] = (hi3_new + state.get("hi3", []))[:80]
+    state["hi3Seen"] = sorted(seen | {c["code"].upper() for c in hi3_new})  # never offer a code as new twice
     state["login"] = login
     state["updated"] = now()
     save("codes.json", state)
