@@ -230,12 +230,14 @@ def hi3_sources():
         say("HI3 wiki failed: %s" % type(e).__name__)
     try:
         html = get_text("https://www.pocketgamer.com/honkai-impact-3rd/codes/")
-        html = re.sub(r"<[^>]+>", "\n", html)
         part = html.split("New and working", 1)[1].split("Expired codes", 1)[0]
         n = 0
-        for m in re.finditer(r"^\s*([A-Za-z0-9]{4,20})\s+[-–]\s+(.+?)\s*$", part, re.M):
-            out.append({"code": m.group(1), "rewards": m.group(2).replace("(new!)", "").strip()[:160]})
-            n += 1
+        for li in re.findall(r"<li>(.*?)</li>", part, re.S):
+            t = re.sub(r"<[^>]+>", "", li).replace("&nbsp;", " ").replace("&amp;", "&")
+            m = re.match(r"\s*([A-Za-z0-9]{4,20})\s*[-–]\s*(.*)$", t.strip())
+            if m:
+                out.append({"code": m.group(1), "rewards": m.group(2).replace("(new!)", "").strip()[:160]})
+                n += 1
         say("HI3 Pocket Gamer: %d working" % n)
     except Exception as e:
         say("HI3 Pocket Gamer failed: %s" % type(e).__name__)
