@@ -13,6 +13,7 @@ They hold only results (done / failed, codes tried), never UIDs or names.
     python3 scripts/hoyo.py codes
 """
 import json
+import re
 import os
 import sys
 import time
@@ -204,6 +205,54 @@ def fetch_codes(name):
     return None
 
 
+def get_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def hi3_sources():
+    """Active HI3 codes from the wiki's Exchange Rewards page and Pocket Gamer's working list."""
+    out = []
+    try:
+        api = "https://honkaiimpact3.fandom.com/api.php?" + urllib.parse.urlencode(
+            {"action": "parse", "page": "Exchange_Rewards", "prop": "wikitext", "format": "json"})
+        text = json.loads(get_text(api))["parse"]["wikitext"]["*"]
+        active = text.split("==Active==", 1)[1].split("==Legacy==", 1)[0]
+        for row in active.split("|-"):
+            m = re.search(r"\|'{3}([A-Za-z0-9]{4,20})'{3}", row)
+            if not m:
+                continue
+            items = re.findall(r"\{\{Item\|([^|}]+)[^}]*?quantity=([0-9,]+)", row)
+            out.append({"code": m.group(1), "rewards": ", ".join("%s %s" % (q, n) for n, q in items)[:160]})
+        say("HI3 wiki: %d active" % len(out))
+    except Exception as e:
+        say("HI3 wiki failed: %s" % type(e).__name__)
+    try:
+        html = get_text("https://www.pocketgamer.com/honkai-impact-3rd/codes/")
+        html = re.sub(r"<[^>]+>", "\n", html)
+        part = html.split("New and working", 1)[1].split("Expired codes", 1)[0]
+        n = 0
+        for m in re.finditer(r"^\s*([A-Za-z0-9]{4,20})\s+[-–]\s+(.+?)\s*$", part, re.M):
+            out.append({"code": m.group(1), "rewards": m.group(2).replace("(new!)", "").strip()[:160]})
+            n += 1
+        say("HI3 Pocket Gamer: %d working" % n)
+    except Exception as e:
+        say("HI3 Pocket Gamer failed: %s" % type(e).__name__)
+    return out
+
+
+def merge_codes(*lists):
+    seen, out = set(), []
+    for lst in lists:
+        for c in lst:
+            k = c["code"].upper()
+            if k not in seen:
+                seen.add(k)
+                out.append(c)
+    return out
+
+
 def account(g, ltoken, ctoken):
     """Finds the game account (uid + server) for a game. Kept in memory only."""
     biz = REDEEM[g]["biz"]
@@ -288,8 +337,8 @@ def codes():
             new_list.append(entry)
             time.sleep(6)  # HoYoverse wants a pause between codes
 
-    # HI3 has no web redeem: just list new codes for the app
-    hi3 = fetch_codes("honkai3rd")
+    # HI3 has no web redeem: just list new codes for the app (wiki + Pocket Gamer + the shared list)
+    hi3 = merge_codes(hi3_sources(), fetch_codes("honkai3rd") or [])
     seen = {x["code"].upper() for x in state.get("hi3", [])}
     first = not state.get("hi3")  # the very first list is old codes, not new ones
     hi3_new = [dict({"code": c["code"], "rewards": c["rewards"], "seen": now()}, **({"old": True} if first else {}))
