@@ -259,6 +259,11 @@
   ],
   "hi3": [
     {
+      "code": "N61QCLK6JK",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-08T04:35:21Z"
+    },
+    {
       "code": "DURANDALGIFT",
       "rewards": "one stamina potion",
       "seen": "2026-12-07T14:06:28Z"
@@ -456,7 +461,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-07T14:06:28Z",
+  "updated": "2026-12-08T04:35:21Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
@@ -483,6 +488,7 @@
     "LOVEKIANA",
     "MOONTUNA",
     "MSPBJZBLNTR2",
+    "N61QCLK6JK",
     "QPAS261QC8",
     "QUBP3NCYI3",
     "SHADOWSHOW",
