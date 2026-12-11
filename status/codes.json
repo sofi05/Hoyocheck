@@ -2,6 +2,14 @@
   "codes": [
     {
       "game": "genshin",
+      "code": "GS73XIABBB",
+      "rewards": "Mora*30000;Hero's Wit*3;Mystic Enhancement Ore*5",
+      "at": "2026-12-11T07:47:01Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
       "code": "ANASTASYA",
       "rewards": "Mora*20000;Hero's Wit*2;Mystic Enhancement Ore*2",
       "at": "2026-12-04T23:27:36Z",
@@ -472,7 +480,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-10T14:49:01Z",
+  "updated": "2026-12-11T07:47:09Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
