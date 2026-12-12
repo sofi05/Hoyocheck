@@ -1,6 +1,46 @@
 {
   "codes": [
     {
+      "game": "hsr",
+      "code": "REDVELVETFR1",
+      "rewards": "60 stellar jade",
+      "at": "2026-12-12T02:47:21Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "hsr",
+      "code": "2026HYFXOXO",
+      "rewards": "60 stellar jade",
+      "at": "2026-12-12T02:47:28Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "hsr",
+      "code": "HT4DV8SBYFTB",
+      "rewards": "",
+      "at": "2026-12-12T02:47:35Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "hsr",
+      "code": "4A5DU8BBHXT3",
+      "rewards": "",
+      "at": "2026-12-12T02:47:41Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "hsr",
+      "code": "7SLDDQTSZESF",
+      "rewards": "",
+      "at": "2026-12-12T02:47:48Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "genshin",
       "code": "GS73XIABBB",
       "rewards": "Mora*30000;Hero's Wit*3;Mystic Enhancement Ore*5",
@@ -480,7 +520,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-11T08:11:00Z",
+  "updated": "2026-12-12T02:47:55Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
