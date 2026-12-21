@@ -331,6 +331,11 @@
   ],
   "hi3": [
     {
+      "code": "JQSMMXE5TO",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2026-12-21T21:16:22Z"
+    },
+    {
       "code": "SEEYOU2027",
       "rewards": "60 Crystals",
       "seen": "2026-12-08T18:58:53Z"
@@ -544,7 +549,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-21T11:06:40Z",
+  "updated": "2026-12-21T21:16:22Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
@@ -564,6 +569,7 @@
     "HI3NEWYEAR",
     "HONKAI23",
     "HONKAI24",
+    "JQSMMXE5TO",
     "KIANA2025",
     "KIANAGIFT",
     "KS58QWGR8W",
