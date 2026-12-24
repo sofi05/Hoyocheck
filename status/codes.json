@@ -2,6 +2,14 @@
   "codes": [
     {
       "game": "hsr",
+      "code": "5A5VAMGNBAV3",
+      "rewards": "",
+      "at": "2026-12-24T19:10:29Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "hsr",
       "code": "STARRAILZZZERO",
       "rewards": "",
       "at": "2026-12-23T19:15:23Z",
@@ -557,7 +565,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-24T10:52:07Z",
+  "updated": "2026-12-24T19:10:37Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
