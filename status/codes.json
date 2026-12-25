@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "genshin",
+      "code": "IVYY41SS212I",
+      "rewards": "",
+      "at": "2026-12-25T10:59:52Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "hsr",
       "code": "5A5VAMGNBAV3",
       "rewards": "",
@@ -565,7 +573,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-25T01:41:56Z",
+  "updated": "2026-12-25T11:00:00Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
