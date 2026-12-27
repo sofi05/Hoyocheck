@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "zzz",
+      "code": "SEASUNBRINGER",
+      "rewards": "",
+      "at": "2026-12-27T13:52:55Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "genshin",
       "code": "IVYY41SS212I",
       "rewards": "",
@@ -573,7 +581,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-27T06:24:03Z",
+  "updated": "2026-12-27T13:53:02Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
