@@ -12,7 +12,9 @@
       "rewards": "Prize draw: primogems, Hero's Wit and more (20 guaranteed primogems only for new/returning players)",
       "note": "Ends 29 Dec 12:59 your time.",
       "link": "https://hoyo.link/uJv3aqXJ4",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Winter_Nears_Its_End"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Winter_Nears_Its_End",
+      "picture": "pictures/gi-winterweb.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/1/1c/Winter_Nears_Its_End.png/revision/latest?cb=20261216061947"
     },
     {
       "id": "gi-newyear",
@@ -25,7 +27,9 @@
       "note": "Community event. HoYoverse's calendar only gives dates; look under Special Events in the game menu for how to join.",
       "link": "",
       "wiki": "",
-      "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Splashscreen_In_the_Pale_Star%27s_Service.png/revision/latest/scale-to-width-down/1200?cb=20261215235410"
+      "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Splashscreen_In_the_Pale_Star%27s_Service.png/revision/latest/scale-to-width-down/1200?cb=20261215235410",
+      "picture": "pictures/gi-newyear.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Splashscreen_In_the_Pale_Star%27s_Service.png/revision/latest/scale-to-width-down/1200?cb=20261215235410"
     },
     {
       "id": "gi-mail73",
@@ -38,7 +42,9 @@
       "note": "In your in-game mail; mails expire 30 days after they arrive. Needs AR 5 before the update.",
       "link": "",
       "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.3",
-      "image": "https://static.wikia.nocookie.net/gensin-impact/images/1/12/Version_7.3_Update_Details.png/revision/latest?cb=20261215231853"
+      "image": "https://static.wikia.nocookie.net/gensin-impact/images/1/12/Version_7.3_Update_Details.png/revision/latest?cb=20261215231853",
+      "picture": "pictures/gi-mail73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/1/12/Version_7.3_Update_Details.png/revision/latest?cb=20261215231853"
     },
     {
       "id": "gi-strategic",
@@ -50,7 +56,9 @@
       "rewards": "420 primogems",
       "note": "Ends 18 Jan 05:59 your time.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Strategic_Planning:_Insightful_Inquiry"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Strategic_Planning:_Insightful_Inquiry",
+      "picture": "pictures/gi-strategic.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/e/eb/Strategic_Planning_Insightful_Inquiry.png/revision/latest/scale-to-width-down/1200?cb=20261204135523"
     },
     {
       "id": "gi-windsrefrain",
@@ -62,7 +70,9 @@
       "rewards": "920 primogems, free 4★ claymore Blazing Lionfang, Crown of Insight",
       "note": "Main 7.3 event. Ends 18 Jan 05:59 your time.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name"
+      "wiki": "https://genshin-impact.fandom.com/wiki/The_Wind's_Refrain,_the_Flower's_Name",
+      "picture": "pictures/gi-windsrefrain.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/0/06/The_Wind%27s_Refrain%2C_the_Flower%27s_Name.png/revision/latest/scale-to-width-down/1200?cb=20261204135518"
     },
     {
       "id": "gi-hilichurl73",
@@ -75,7 +85,9 @@
       "note": "HoYoLAB web event: small quests on HoYoLAB. New round for 7.3.",
       "link": "https://act.hoyolab.com/ys/event/bbs-event-20251029points/index.html?hyl_presentation_style=fullscreen&hyl_auth_required=true",
       "wiki": "",
-      "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/81/Splashscreen_Darkest_Night_Turns_to_Dawn.png/revision/latest/scale-to-width-down/1200?cb=20261215235346"
+      "image": "https://static.wikia.nocookie.net/gensin-impact/images/8/81/Splashscreen_Darkest_Night_Turns_to_Dawn.png/revision/latest/scale-to-width-down/1200?cb=20261215235346",
+      "picture": "pictures/gi-hilichurl73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/8/81/Splashscreen_Darkest_Night_Turns_to_Dawn.png/revision/latest/scale-to-width-down/1200?cb=20261215235346"
     },
     {
       "id": "gi-overflow73",
@@ -87,7 +99,9 @@
       "rewards": "Double artifact domain rewards, 3 times a day",
       "note": "Ends 25 Jan 05:59 your time. Needs AR 20.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Overflowing_Favor/2027-01-18"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Overflowing_Favor/2027-01-18",
+      "picture": "pictures/gi-overflow73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/2/21/Overflowing_Favor_2026-10-26.png/revision/latest?cb=20261024120142"
     },
     {
       "id": "gi-stygian73",
@@ -99,7 +113,9 @@
       "rewards": "Up to 450 primogems, materials",
       "note": "Ends 26 Jan 05:59 your time. The extra artifact rewards for resin stop earlier: 2 Jan 05:59.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23",
+      "picture": "pictures/gi-stygian73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/b/b0/Stygian_Onslaught_2025-10-29.png/revision/latest?cb=20251027040639"
     },
     {
       "id": "gi-aq73",
@@ -112,7 +128,9 @@
       "note": "\"To a Dawn Unstained\" and \"The World She Loves\". Deadline 26 Jan 16:59 your time. Needs AR 18 and Act VI done first.",
       "link": "",
       "wiki": "https://genshin-impact.fandom.com/wiki/The_World_She_Loves",
-      "image": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233"
+      "image": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233",
+      "picture": "pictures/gi-aq73.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233"
     },
     {
       "id": "gi-kristall",
@@ -124,7 +142,9 @@
       "rewards": "400 primogems",
       "note": "Exploration missions in Novokitezhgrad and Wingspan Peak. Started in 7.2. Ends 26 Jan 16:59 your time.",
       "link": "",
-      "wiki": "https://genshin-impact.fandom.com/wiki/Where_Kristall_Roots_Run_Deep"
+      "wiki": "https://genshin-impact.fandom.com/wiki/Where_Kristall_Roots_Run_Deep",
+      "picture": "pictures/gi-kristall.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/a/af/Where_Kristall_Roots_Run_Deep.png/revision/latest?cb=20261102042006"
     },
     {
       "id": "gi-maint74",
@@ -139,7 +159,9 @@
       "note": "Expected date: not announced yet. The notice usually comes 2 days before. Picture is from 7.3 until the 7.4 art is out.",
       "link": "",
       "wiki": "https://genshin-impact.fandom.com/wiki/Version/7.4",
-      "image": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233"
+      "image": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233",
+      "picture": "pictures/gi-maint74.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest/scale-to-width-down/1200?cb=20261215235233"
     },
     {
       "id": "sr-planar48",
@@ -151,7 +173,9 @@
       "rewards": "Double planar ornament rewards",
       "note": "Ends 18 Jan 05:59 your time.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Planar_Fissure/2027-01-04"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Planar_Fissure/2027-01-04",
+      "picture": "pictures/sr-planar48.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/91/Event_Planar_Fissure.png/revision/latest/scale-to-width-down/1200?cb=20260726044453"
     },
     {
       "id": "sr-mail48",
@@ -164,7 +188,9 @@
       "note": "In your in-game mail. The bug-fix one closes 22 Jan 12:59 your time.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.8",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505",
+      "picture": "pictures/sr-mail48.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505"
     },
     {
       "id": "sr-gift48",
@@ -176,7 +202,9 @@
       "rewards": "10 Star Rail Special Passes + pet Eous",
       "note": "Ends 31 Jan 05:59 your time. Start by 24 Jan to get all 7 days.",
       "link": "",
-      "wiki": "https://honkai-star-rail.fandom.com/wiki/Gift_of_Odyssey/2026-12-23"
+      "wiki": "https://honkai-star-rail.fandom.com/wiki/Gift_of_Odyssey/2026-12-23",
+      "picture": "pictures/sr-gift48.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/7/78/Event_Gift_of_Odyssey_2026-12-23.png/revision/latest/scale-to-width-down/1200?cb=20261211201712"
     },
     {
       "id": "sr-arcadia",
@@ -189,7 +217,9 @@
       "note": "Main 4.8 event, opens with the story \"Planarcadia Reverie\". Ends 31 Jan 16:59 your time.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.8",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Event_En-nah_Arcadia_Symphony%21.png/revision/latest?cb=20261223155241"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Event_En-nah_Arcadia_Symphony%21.png/revision/latest?cb=20261223155241",
+      "picture": "pictures/sr-arcadia.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3f/Event_En-nah_Arcadia_Symphony%21.png/revision/latest?cb=20261223155241"
     },
     {
       "id": "sr-containment",
@@ -202,7 +232,9 @@
       "note": "Dice event. Starts 13 Jan 14:00, ends 31 Jan 16:59 your time. Needs Trailblaze Level 21.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.8",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6f/Splash_Screen_Let_Sleeping_Sharks_Lie.png/revision/latest/scale-to-width-down/1200?cb=20261221154645"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6f/Splash_Screen_Let_Sleeping_Sharks_Lie.png/revision/latest/scale-to-width-down/1200?cb=20261221154645",
+      "picture": "pictures/sr-containment.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/6/6f/Splash_Screen_Let_Sleeping_Sharks_Lie.png/revision/latest/scale-to-width-down/1200?cb=20261221154645"
     },
     {
       "id": "sr-readymove",
@@ -215,7 +247,9 @@
       "note": "Starts 20 Jan 09:30, ends 31 Jan 16:59 your time. Needs Trailblaze Level 21.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.8",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8d/Splash_Screen_The_Greatest_Glow.png/revision/latest/scale-to-width-down/1200?cb=20261221154705"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8d/Splash_Screen_The_Greatest_Glow.png/revision/latest/scale-to-width-down/1200?cb=20261221154705",
+      "picture": "pictures/sr-readymove.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/8d/Splash_Screen_The_Greatest_Glow.png/revision/latest/scale-to-width-down/1200?cb=20261221154705"
     },
     {
       "id": "sr-maint50",
@@ -230,7 +264,9 @@
       "note": "4.8 officially ends 31 Jan 19:00 your time; the end time is an estimate. Picture is from 4.8 until the 5.0 art is out.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Version/4.8",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505",
+      "picture": "pictures/sr-maint50.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/84/Splash_Screen_Traveler_from_the_Film_Reel.png/revision/latest/scale-to-width-down/1200?cb=20261221154505"
     },
     {
       "id": "sr-astrayao",
@@ -243,7 +279,9 @@
       "note": "Just log in. Runs until version 5.0 ends; mid-March is an estimate, so claim early. Needs Trailblaze Level 3.",
       "link": "",
       "wiki": "https://honkai-star-rail.fandom.com/wiki/Intersecting_Melodies",
-      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3e/Event_Intersecting_Melodies.png/revision/latest/scale-to-width-down/1200?cb=20261223031357"
+      "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3e/Event_Intersecting_Melodies.png/revision/latest/scale-to-width-down/1200?cb=20261223031357",
+      "picture": "pictures/sr-astrayao.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/3e/Event_Intersecting_Melodies.png/revision/latest/scale-to-width-down/1200?cb=20261223031357"
     },
     {
       "id": "zz34-heart",
@@ -255,7 +293,9 @@
       "rewards": "Polychromes, Boopons, materials",
       "note": "Ends 4 Jan 05:59 your time. Needs Inter-Knot Lv. 20.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Unbelievable_Heart!"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Unbelievable_Heart!",
+      "picture": "pictures/zz34-heart.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/7e/Event_Unbelievable_Heart%21.png/revision/latest/scale-to-width-down/1200?cb=20261215104735"
     },
     {
       "id": "zz34-teaparty",
@@ -267,7 +307,9 @@
       "rewards": "Polychromes, materials, Tea Party Master namecard",
       "note": "Ends 4 Jan 05:59 your time. Needs Inter-Knot Lv. 20.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Speak_Your_Mind_Tea_Party!"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Speak_Your_Mind_Tea_Party!",
+      "picture": "pictures/zz34-teaparty.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/51/Event_Speak_Your_Mind_Tea_Party%21.png/revision/latest/scale-to-width-down/1200?cb=20261207124211"
     },
     {
       "id": "zz34-allnew",
@@ -293,7 +335,9 @@
       "rewards": "Double Agent and W-Engine materials, daily limit",
       "note": "Starts 7 Jan 06:00, ends 12 Jan 05:59 your time. 5 times a day.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2027-01-07"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2027-01-07",
+      "picture": "pictures/zz34-databounty.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/72/Event_Data_Bounty_Combat_Simulation.png/revision/latest/scale-to-width-down/1200?cb=20261212091138"
     },
     {
       "id": "zz34-decibels",
@@ -305,7 +349,9 @@
       "rewards": "Polychromes, Boopons, materials",
       "note": "Music event with Pom-Pom. Ends 12 Jan 05:59 your time.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Operation_Maximum_Decibels"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Operation_Maximum_Decibels",
+      "picture": "pictures/zz34-decibels.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/f/fc/Event_Operation_Maximum_Decibels.png/revision/latest/scale-to-width-down/1200?cb=20261221063823"
     },
     {
       "id": "zz34-ennah",
@@ -317,7 +363,9 @@
       "rewards": "10 Boopons",
       "note": "Ends 12 Jan 05:59 your time. Start by 5 Jan to get all 7 days.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/\"En-Nah\"_Into_Your_Lap/2026-12-23"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/\"En-Nah\"_Into_Your_Lap/2026-12-23",
+      "picture": "pictures/zz34-ennah.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/9c/Event_En-Nah_Into_Your_Lap_3.4.png/revision/latest/scale-to-width-down/1200?cb=20261221063324"
     },
     {
       "id": "zz34-labyrinth",
@@ -330,7 +378,9 @@
       "note": "New season of the labyrinth mode. The wiki lists its end as 11 Jan 18:59 your time.",
       "link": "",
       "wiki": "https://zenless-zone-zero.fandom.com/wiki/Enigma_of_the_Labyrinth:_Dark_Dungeon_Survival",
-      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Splashscreen_The_Finality_of_the_Day.png/revision/latest/scale-to-width-down/1200?cb=20261201092137"
+      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Splashscreen_The_Finality_of_the_Day.png/revision/latest/scale-to-width-down/1200?cb=20261201092137",
+      "picture": "pictures/zz34-labyrinth.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a2/Splashscreen_The_Finality_of_the_Day.png/revision/latest/scale-to-width-down/1200?cb=20261201092137"
     },
     {
       "id": "zz34-snap",
@@ -354,7 +404,9 @@
       "rewards": "240 Polychromes, Pom-Pom Plush accessory and more",
       "note": "Ends 12 Jan 05:59 your time. Start by 5 Jan to get all 7 days.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous",
+      "picture": "pictures/zz34-starbound.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/30/Event_Starbound_Rendezvous.png/revision/latest/scale-to-width-down/1200?cb=20261221063600"
     },
     {
       "id": "zz34-surprises",
@@ -366,7 +418,9 @@
       "rewards": "1,600 Polychromes",
       "note": "Starts 1 Jan 12:00, ends 12 Jan 05:59 your time. Start by 5 Jan to get all 7 days.",
       "link": "",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01",
+      "picture": "pictures/zz34-surprises.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/01/Event_Surprises_Are_on_the_Way.png/revision/latest?cb=20250521061456"
     },
     {
       "id": "zz34-theater",
@@ -407,7 +461,9 @@
       "note": "Audition stages, quick to clear. End time assumed the same as the first half; check in game.",
       "link": "",
       "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.4",
-      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d1/Splashscreen_The_Finality_of_the_Day_Collab.png/revision/latest/scale-to-width-down/1200?cb=20261201103519"
+      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d1/Splashscreen_The_Finality_of_the_Day_Collab.png/revision/latest/scale-to-width-down/1200?cb=20261201103519",
+      "picture": "pictures/zz34-callback2.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d1/Splashscreen_The_Finality_of_the_Day_Collab.png/revision/latest/scale-to-width-down/1200?cb=20261201103519"
     },
     {
       "id": "zz34-dawnweb",
@@ -419,7 +475,9 @@
       "rewards": "Up to 340 Polychromes for friends who return or join",
       "note": "Only the invite part is still open, until 12 Jan 18:59 your time. The 7-day login (480 Polychromes) ran 20 Nov to 1 Dec.",
       "link": "https://hoyo.link/5yqHKFHnS",
-      "wiki": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Battle_Before_Dawn_(Web_Event)"
+      "wiki": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Battle_Before_Dawn_(Web_Event)",
+      "picture": "pictures/zz34-dawnweb.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/98/Event_Return_to_Ridu_Dreams_Reborn.png/revision/latest?cb=20261203172922"
     },
     {
       "id": "zz34-openingact",
@@ -460,7 +518,9 @@
       "note": "3.4 officially ends 12 Jan 19:00 your time; the end time is an estimate until the notice comes out.",
       "link": "",
       "wiki": "https://zenless-zone-zero.fandom.com/wiki/Version/3.5",
-      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e6/Version_3.5_Special_Program_Announcement.png/revision/latest/scale-to-width-down/1200?cb=20261225040814"
+      "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e6/Version_3.5_Special_Program_Announcement.png/revision/latest/scale-to-width-down/1200?cb=20261225040814",
+      "picture": "pictures/zz-maint35.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/zenless-zone-zero/images/e/e6/Version_3.5_Special_Program_Announcement.png/revision/latest/scale-to-width-down/1200?cb=20261225040814"
     },
     {
       "id": "zz34-robin",
@@ -487,7 +547,9 @@
       "note": "Claim before 7 Jan 06:00 your time. Needs Lv. 9 before the update.",
       "link": "",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png"
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png",
+      "picture": "pictures/hi-mail92.jpg",
+      "pictureFrom": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/14/aac8e5625e4e5a53ca93c2a20db7ff39_1249255554129239503.png"
     },
     {
       "id": "hi-chapter92b",
@@ -500,7 +562,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135"
+      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135",
+      "picture": "pictures/hi-chapter92b.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135"
     },
     {
       "id": "hi-feathers",
@@ -513,7 +577,9 @@
       "note": "Do 4 of the 5 missions on the event page. Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://marisaimpact.com/images/events/92/5.png"
+      "image": "https://marisaimpact.com/images/events/92/5.png",
+      "picture": "pictures/hi-feathers.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/92/5.png"
     },
     {
       "id": "hi-login92",
@@ -526,7 +592,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://marisaimpact.com/images/events/92/event2.png"
+      "image": "https://marisaimpact.com/images/events/92/event2.png",
+      "picture": "pictures/hi-login92.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/92/event2.png"
     },
     {
       "id": "hi-showtime",
@@ -539,7 +607,9 @@
       "note": "Main 9.2 event (auto chess). Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://marisaimpact.com/images/events/92/event4.png"
+      "image": "https://marisaimpact.com/images/events/92/event4.png",
+      "picture": "pictures/hi-showtime.jpg",
+      "pictureFrom": "https://marisaimpact.com/images/events/92/event4.png"
     },
     {
       "id": "hi-strikerich",
@@ -552,7 +622,9 @@
       "note": "Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/17f05fba7d29cab5f48a6fb1149910d3_6451037659747870931.png"
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/17f05fba7d29cab5f48a6fb1149910d3_6451037659747870931.png",
+      "picture": "pictures/hi-strikerich.jpg",
+      "pictureFrom": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/16/17f05fba7d29cab5f48a6fb1149910d3_6451037659747870931.png"
     },
     {
       "id": "hi-wraith",
@@ -565,7 +637,9 @@
       "note": "New story chapter with Vita. Dates are estimates for global servers (Marisa Impact's 9.2 calendar), so check in game.",
       "link": "https://marisaimpact.com/calendar92",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/5/5e/Vita_%28AstralOp%29.png/revision/latest?cb=20261224040339"
+      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/5/5e/Vita_%28AstralOp%29.png/revision/latest?cb=20261224040339",
+      "picture": "pictures/hi-wraith.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/5/5e/Vita_%28AstralOp%29.png/revision/latest?cb=20261224040339"
     },
     {
       "id": "hi-maint93",
@@ -580,7 +654,9 @@
       "note": "Expected: 9.2 runs until 25 Feb. Times follow the 9.2 America-server maintenance (about 6 hours). Picture is from 9.2 for now.",
       "link": "",
       "wiki": "https://honkaiimpact3.fandom.com/wiki/Version_9.2",
-      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135"
+      "image": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135",
+      "picture": "pictures/hi-maint93.jpg",
+      "pictureFrom": "https://static.wikia.nocookie.net/honkaiimpact3_gamepedia_en/images/d/de/Version_9.2.jpg/revision/latest?cb=20261224040135"
     }
   ]
 }
