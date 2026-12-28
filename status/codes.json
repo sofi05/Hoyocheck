@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "genshin",
+      "code": "HAPPYNEWYEAR",
+      "rewards": "Mora*20000;Grace of Everwinter*1;Hero's Wit*3;Order of the Morning*1;Hoarfrost Soup*1;Iridescent Aria*1;\"Energy-Replenishing Meal\"*1",
+      "at": "2026-12-28T12:18:31Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "zzz",
       "code": "SEASUNBRINGER",
       "rewards": "",
@@ -586,7 +594,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-28T01:35:07Z",
+  "updated": "2026-12-28T12:18:39Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
