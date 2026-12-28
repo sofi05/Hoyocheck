@@ -363,6 +363,11 @@
   ],
   "hi3": [
     {
+      "code": "ZYI8UOJY6Z",
+      "rewards": "100 Crystals",
+      "seen": "2026-12-28T01:35:07Z"
+    },
+    {
       "code": "JQSMMXE5TO",
       "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
       "seen": "2026-12-21T21:16:22Z"
@@ -581,7 +586,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-27T20:54:35Z",
+  "updated": "2026-12-28T01:35:07Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
@@ -621,6 +626,7 @@
     "TOSENADINA",
     "V75GIFT",
     "WITHKIANA",
-    "ZBL0W0QI8T"
+    "ZBL0W0QI8T",
+    "ZYI8UOJY6Z"
   ]
 }
