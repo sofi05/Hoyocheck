@@ -2,6 +2,14 @@
   "codes": [
     {
       "game": "genshin",
+      "code": "TSARITSA",
+      "rewards": "Primogem*30;Mora*20000;Hero's Wit*2",
+      "at": "2026-12-29T17:30:00Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
+      "game": "genshin",
       "code": "HAPPYNEWYEAR",
       "rewards": "Mora*20000;Grace of Everwinter*1;Hero's Wit*3;Order of the Morning*1;Hoarfrost Soup*1;Iridescent Aria*1;\"Energy-Replenishing Meal\"*1",
       "at": "2026-12-28T12:18:31Z",
@@ -594,7 +602,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-29T07:36:52Z",
+  "updated": "2026-12-29T17:30:08Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
