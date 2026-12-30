@@ -1,6 +1,14 @@
 {
   "codes": [
     {
+      "game": "zzz",
+      "code": "WITHCECILIA",
+      "rewards": "Polychrome*300;Senior Investigator Log*2;W-Engine Energy Module*3;Denny*30,000",
+      "at": "2026-12-30T17:15:13Z",
+      "result": "redeemed",
+      "message": "Redeemed"
+    },
+    {
       "game": "genshin",
       "code": "TSARITSA",
       "rewards": "Primogem*30;Mora*20000;Hero's Wit*2",
@@ -602,7 +610,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2026-12-30T07:06:52Z",
+  "updated": "2026-12-30T17:15:20Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
