@@ -387,6 +387,11 @@
   ],
   "hi3": [
     {
+      "code": "OXXQNLNK3W",
+      "rewards": "500 Asterite, 1 Stamina Potion, 4 HOHO Vacation Tickets",
+      "seen": "2027-01-01T22:25:15Z"
+    },
+    {
       "code": "ZYI8UOJY6Z",
       "rewards": "100 Crystals",
       "seen": "2026-12-28T01:35:07Z"
@@ -610,7 +615,7 @@
     }
   ],
   "login": "ok",
-  "updated": "2027-01-01T17:40:14Z",
+  "updated": "2027-01-01T22:25:15Z",
   "hi3Seen": [
     "2B6TFBU5CUYB",
     "30KP7NTGCM",
@@ -639,6 +644,7 @@
     "MOONTUNA",
     "MSPBJZBLNTR2",
     "N61QCLK6JK",
+    "OXXQNLNK3W",
     "QPAS261QC8",
     "QUBP3NCYI3",
     "SEEYOU2027",
